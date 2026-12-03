@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T17:04:59.643363",
+  "updated_at": "2026-12-03T21:13:52.175461",
   "capital": 5000,
   "tw_regime": "震盪",
-  "vix": 18.75,
+  "vix": 18.44,
   "fng": 12,
   "plan": [
     {
@@ -15,7 +15,7 @@
     {
       "prio": 0,
       "market": "加密",
-      "label": "黃金買點 TRX",
+      "label": "黃金買點 BTC",
       "detail": "FNG=12；再跌 15% 停損；RSI > 60 或 FNG > 60 時分批獲利",
       "alloc": 2500
     }
