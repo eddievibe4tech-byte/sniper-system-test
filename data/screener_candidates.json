@@ -1,57 +1,17 @@
 {
   "candidates": [
     {
-      "code": "2356",
-      "name": "英業達",
+      "code": "2382",
+      "name": "廣達",
       "industry": "電腦及週邊設備業",
-      "revenue_yoy": 46.02,
+      "revenue_yoy": 103.96,
       "inst_buy_days": 3,
-      "current_price": 41.9,
-      "ma20": 47.35,
-      "screened_at": "2026-11-27"
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "industry": "電子工業",
-      "revenue_yoy": 45.73,
-      "inst_buy_days": 4,
-      "current_price": 219.0,
-      "ma20": 228.15,
-      "screened_at": "2026-11-27"
-    },
-    {
-      "code": "2301",
-      "name": "光寶科",
-      "industry": "電腦及週邊設備業",
-      "revenue_yoy": 32.01,
-      "inst_buy_days": 4,
-      "current_price": 195.5,
-      "ma20": 211.3,
-      "screened_at": "2026-11-27"
-    },
-    {
-      "code": "2002",
-      "name": "中鋼",
-      "industry": "鋼鐵工業",
-      "revenue_yoy": 30.98,
-      "inst_buy_days": 3,
-      "current_price": 17.25,
-      "ma20": 18.16,
-      "screened_at": "2026-11-27"
-    },
-    {
-      "code": "2412",
-      "name": "中華電",
-      "industry": "電子工業",
-      "revenue_yoy": 13.45,
-      "inst_buy_days": 3,
-      "current_price": 165.5,
-      "ma20": 162.85,
-      "screened_at": "2026-11-27"
+      "current_price": 270.0,
+      "ma20": 274.48,
+      "screened_at": "2026-12-04"
     }
   ],
-  "updated_at": "2026-11-27T19:53:51.912628",
+  "updated_at": "2026-12-04T19:40:52.500853",
   "rules_applied": "RELAXED (auto)",
   "error": null
 }
