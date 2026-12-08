@@ -1,39 +1,17 @@
 {
   "candidates": [
     {
-      "coin_id": "tron",
-      "symbol": "TRX",
-      "name": "TRON",
-      "price": 0.265824,
-      "market_cap": 25273567866,
-      "change_24h": 2.76,
-      "change_7d": -10.74,
-      "rsi": 28.15,
-      "ma20": 0.29,
-      "price_above_ma20": false,
-      "fear_greed": 6,
-      "scenario": "黃金買點",
-      "recommendation": "積極買入",
-      "win_rate": "90%",
-      "win_rate_note": "歷史統計：BTC 日線、1 年期；山寨幣僅供參考",
-      "position_size": "≤ 加密貨幣預算 50%（分 2 批，單批 ≤ 5,000 元）",
-      "stop_loss": "再跌 15% 停損",
-      "take_profit": "RSI > 60 或 FNG > 60 時分批獲利",
-      "holding_period": "3-6 個月",
-      "screened_at": "2026-12-07 09:31"
-    },
-    {
       "coin_id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48398,
-      "market_cap": 973770047596,
-      "change_24h": 10.0,
-      "change_7d": -18.61,
-      "rsi": 28.36,
-      "ma20": 57011.79,
+      "price": 47847,
+      "market_cap": 962908026733,
+      "change_24h": 0.3,
+      "change_7d": -22.08,
+      "rsi": 27.02,
+      "ma20": 56206.36,
       "price_above_ma20": false,
-      "fear_greed": 6,
+      "fear_greed": 7,
       "scenario": "黃金買點",
       "recommendation": "積極買入",
       "win_rate": "90%",
@@ -42,16 +20,16 @@
       "stop_loss": "再跌 15% 停損",
       "take_profit": "RSI > 60 或 FNG > 60 時分批獲利",
       "holding_period": "3-6 個月",
-      "screened_at": "2026-12-07 09:30"
+      "screened_at": "2026-12-08 11:40"
     }
   ],
   "fear_greed_index": {
-    "value": 6,
+    "value": 7,
     "classification": "Extreme Fear",
-    "timestamp": 1796601600
+    "timestamp": 1796688000
   },
   "market_scenario": null,
-  "updated_at": "2026-12-07T09:33:37.189347",
+  "updated_at": "2026-12-08T11:42:57.183273",
   "rules_applied": {
     "fear_greed_max": 75,
     "min_market_cap": 1000000000,
