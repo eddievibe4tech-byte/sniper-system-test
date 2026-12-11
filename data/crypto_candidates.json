@@ -1,12 +1,57 @@
 {
-  "candidates": [],
+  "candidates": [
+    {
+      "coin_id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "price": 46646,
+      "market_cap": 938450056760,
+      "change_24h": -1.56,
+      "change_7d": -9.26,
+      "rsi": 29.82,
+      "ma20": 54331.72,
+      "price_above_ma20": false,
+      "fear_greed": 5,
+      "scenario": "黃金買點",
+      "recommendation": "積極買入",
+      "win_rate": "90%",
+      "win_rate_note": "歷史統計：BTC 日線、1 年期；山寨幣僅供參考",
+      "position_size": "≤ 加密貨幣預算 50%（分 2 批，單批 ≤ 5,000 元）",
+      "stop_loss": "再跌 15% 停損",
+      "take_profit": "RSI > 60 或 FNG > 60 時分批獲利",
+      "holding_period": "3-6 個月",
+      "screened_at": "2026-12-11 16:06"
+    },
+    {
+      "coin_id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.06,
+      "market_cap": 5415629073,
+      "change_24h": -3.1,
+      "change_7d": -16.34,
+      "rsi": 28.75,
+      "ma20": 8.35,
+      "price_above_ma20": false,
+      "fear_greed": 5,
+      "scenario": "黃金買點",
+      "recommendation": "積極買入",
+      "win_rate": "90%",
+      "win_rate_note": "歷史統計：BTC 日線、1 年期；山寨幣僅供參考",
+      "position_size": "≤ 加密貨幣預算 50%（分 2 批，單批 ≤ 5,000 元）",
+      "stop_loss": "再跌 15% 停損",
+      "take_profit": "RSI > 60 或 FNG > 60 時分批獲利",
+      "holding_period": "3-6 個月",
+      "screened_at": "2026-12-11 16:08"
+    }
+  ],
   "fear_greed_index": {
     "value": 5,
     "classification": "Extreme Fear",
-    "timestamp": 1796860800
+    "timestamp": 1796947200
   },
   "market_scenario": null,
-  "updated_at": "2026-12-10T15:09:22.049411",
+  "updated_at": "2026-12-11T16:09:05.183898",
   "rules_applied": {
     "fear_greed_max": 75,
     "min_market_cap": 1000000000,
