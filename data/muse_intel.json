@@ -1,1 +1,18 @@
-{"updated_at": "", "latest_ai_digest": null, "ai_status": "initialized", "items": []}
+{
+  "updated_at": "2026-12-12 15:10:12 UTC+8",
+  "new_items_added": 1,
+  "ai_status": "fallback_to_raw (qwen/qwen3-next-80b-a3b-instruct:free: HTTP 404)",
+  "latest_ai_digest": null,
+  "items": [
+    {
+      "id": "1406a1e09db90e41",
+      "received_at": "2026-12-12 15:09",
+      "source": "Meta Muse",
+      "category": "系統測試",
+      "sentiment": "中性",
+      "tickers": "TEST",
+      "summary": "Meta Muse → Apps Script V2 → GitHub Actions 端到端連線驗證",
+      "url": "https://muse.ai"
+    }
+  ]
+}
