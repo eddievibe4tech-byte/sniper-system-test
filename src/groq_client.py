@@ -55,21 +55,40 @@ class GroqClient:
 
     def __init__(self, api_key: Optional[str] = None, model: Optional[str] = None):
         """
-        初始化 Groq 客戶端
+        初始化 LLM 客戶端（預設 Groq，可切換至 OpenRouter）
 
         Args:
-            api_key: Groq API Key，若未提供則從環境變數 GROQ_API_KEY 讀取
-            model: 使用的模型名稱；若未提供則由動態模型解析鏈決定
-                   （env GROQ_MODEL 空字串防呆 → /models 動態抓取 → 靜態兜底鏈）
+            api_key: API Key；Groq 模式讀 GROQ_API_KEY、OpenRouter 模式讀 OPENROUTER_API_KEY
+            model: 使用的模型名稱；Groq 模式若未提供則由動態模型解析鏈決定
+                   （env GROQ_MODEL 空字串防呆 → /models 動態抓取 → 靜態兜底鏈），
+                   OpenRouter 模式則依 model 參數 → env OPENROUTER_MODEL → 預設 @preset/coding-free
         """
-        self.api_key = api_key or os.getenv('GROQ_API_KEY', '')
-        # 🔴 修正：空字串 env 不再覆蓋預設值（GitHub Actions 未設定 repo Variable
-        #    時會注入空字串，os.getenv 預設值不生效 → payload model="" → 404）
-        # 🔴 修正：不再硬編碼 OpenRouter 風格 ID（qwen/qwen3.6-27b 在 Groq 會 100% 404）
-        self.fallback_chain = get_dynamic_model_chain(self.api_key)
-        preferred = (model or os.getenv('GROQ_MODEL') or "").strip()
-        self.model = preferred if preferred in self.fallback_chain else self.fallback_chain[0]
-        self.base_url = 'https://api.groq.com/openai/v1/chat/completions'
+        # LLM_PROVIDER 大小寫不敏感；未設定/空字串（GitHub Actions 未設定 repo Variable
+        # 時會注入空字串）一律視為 groq，維持既有行為不變
+        self.llm_provider = (os.getenv('LLM_PROVIDER') or 'groq').strip().lower()
+
+        if self.llm_provider == 'openrouter':
+            self.api_key = api_key or os.getenv('OPENROUTER_API_KEY', '')
+            # OpenRouter 免費 Preset 備援鏈：主模型 + OPENROUTER_MODELS 逗號分隔備援（去重），
+            # 不呼叫 Groq 的 get_dynamic_model_chain（其模型 ID 在 OpenRouter 無意義）
+            primary_model = ((model or os.getenv('OPENROUTER_MODEL') or '').strip()
+                             or '@preset/coding-free')
+            self.fallback_chain = [primary_model]
+            for candidate in (os.getenv('OPENROUTER_MODELS') or '').split(','):
+                candidate = candidate.strip()
+                if candidate and candidate not in self.fallback_chain:
+                    self.fallback_chain.append(candidate)
+            self.model = self.fallback_chain[0]
+            self.base_url = 'https://openrouter.ai/api/v1/chat/completions'
+        else:
+            self.api_key = api_key or os.getenv('GROQ_API_KEY', '')
+            # 🔴 修正：空字串 env 不再覆蓋預設值（GitHub Actions 未設定 repo Variable
+            #    時會注入空字串，os.getenv 預設值不生效 → payload model="" → 404）
+            # 🔴 修正：不再硬編碼 OpenRouter 風格 ID（qwen/qwen3.6-27b 在 Groq 會 100% 404）
+            self.fallback_chain = get_dynamic_model_chain(self.api_key)
+            preferred = (model or os.getenv('GROQ_MODEL') or "").strip()
+            self.model = preferred if preferred in self.fallback_chain else self.fallback_chain[0]
+            self.base_url = 'https://api.groq.com/openai/v1/chat/completions'
         self.max_retries = 3
         self.retry_delay = 2.0
 
@@ -88,6 +107,8 @@ class GroqClient:
             API 回應資料，全鏈失敗時返回 None
         """
         if not self.api_key:
+            if getattr(self, 'llm_provider', 'groq') == 'openrouter':
+                raise ValueError("OpenRouter API Key 未設定（請設定 OPENROUTER_API_KEY 環境變數或 Secret）")
             raise ValueError("Groq API Key 未設定")
 
         url = self.base_url
@@ -96,6 +117,10 @@ class GroqClient:
             "Authorization": f"Bearer {self.api_key}",
             "Content-Type": "application/json"
         }
+        if getattr(self, 'llm_provider', 'groq') == 'openrouter':
+            # OpenRouter 要求的來源識別 headers（免費 Preset 亦建議帶上以利配額/歸因）
+            headers["HTTP-Referer"] = "https://github.com/eddievibe4tech-byte/sniper-system-test"
+            headers["X-Title"] = "Sniper System"
 
         # 🔴 核心修正：遍歷整個 fallback chain（而非只打單一模型）
         for current_model in self.fallback_chain:

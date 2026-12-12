@@ -126,6 +126,94 @@ class TestMakeRequest:
             client._make_request([])
 
 
+class TestLLMProviderSwitch:
+    """LLM_PROVIDER 切換：openrouter 免費 Preset vs 預設 groq（向後相容）"""
+
+    @patch('src.groq_client.requests.post')
+    def test_openrouter_provider_uses_openrouter_url_preset_and_headers(self, mock_post, monkeypatch):
+        """openrouter 模式：打 OpenRouter URL、payload model=@preset/coding-free、
+        帶 HTTP-Referer/X-Title headers、OPENROUTER_MODELS 去重備援，
+        且不呼叫 Groq 的 get_dynamic_model_chain；缺 Key 時錯誤訊息提示 OpenRouter"""
+        monkeypatch.setenv('LLM_PROVIDER', 'OPENROUTER')  # 大小寫不敏感
+        monkeypatch.setenv('OPENROUTER_API_KEY', 'or_test_key')
+        monkeypatch.delenv('OPENROUTER_MODEL', raising=False)
+        monkeypatch.setenv(
+            'OPENROUTER_MODELS',
+            '@preset/coding-free, meta-llama/llama-3.3-70b-instruct:free, @preset/coding-free',
+        )
+
+        mock_response = MagicMock()
+        mock_response.status_code = 200
+        mock_response.json.return_value = {'choices': [{'message': {'content': '{"ok": true}'}}]}
+        mock_post.return_value = mock_response
+
+        with patch('src.groq_client.get_dynamic_model_chain') as mock_chain:
+            client = GroqClient()
+            assert client.llm_provider == 'openrouter'
+            assert client.api_key == 'or_test_key'
+            assert client.base_url == 'https://openrouter.ai/api/v1/chat/completions'
+            assert client.model == '@preset/coding-free'
+            # 備援鏈去重（重複的 preset 只保留一次）且去除空白
+            assert client.fallback_chain == [
+                '@preset/coding-free',
+                'meta-llama/llama-3.3-70b-instruct:free',
+            ]
+            result = client._make_request([{'role': 'user', 'content': 'test'}])
+
+        mock_chain.assert_not_called()  # openrouter 不走 Groq 動態解析鏈
+        assert result is not None
+        mock_post.assert_called_once()
+        called_url = mock_post.call_args.args[0]
+        sent_headers = mock_post.call_args.kwargs['headers']
+        sent_payload = mock_post.call_args.kwargs['json']
+        assert called_url == 'https://openrouter.ai/api/v1/chat/completions'
+        assert sent_payload['model'] == '@preset/coding-free'
+        assert sent_headers['Authorization'] == 'Bearer or_test_key'
+        assert sent_headers['HTTP-Referer'] == 'https://github.com/eddievibe4tech-byte/sniper-system-test'
+        assert sent_headers['X-Title'] == 'Sniper System'
+
+        # 缺少 OPENROUTER_API_KEY → 錯誤訊息明確提示 OpenRouter（而非 Groq）
+        monkeypatch.delenv('OPENROUTER_API_KEY', raising=False)
+        client_no_key = GroqClient()
+        assert client_no_key.api_key == ''
+        with pytest.raises(ValueError, match="OpenRouter API Key 未設定"):
+            client_no_key._make_request([{'role': 'user', 'content': 'test'}])
+
+    @patch('src.groq_client.requests.post')
+    def test_default_groq_provider_behavior_unchanged(self, mock_post, monkeypatch):
+        """預設（未設定 LLM_PROVIDER）groq 模式行為不變：打 Groq URL、
+        模型由 fallback 鏈首位決定、headers 不帶 OpenRouter 專屬欄位"""
+        monkeypatch.delenv('LLM_PROVIDER', raising=False)
+        monkeypatch.setenv('GROQ_API_KEY', 'test_key')
+        monkeypatch.delenv('OPENROUTER_API_KEY', raising=False)
+        monkeypatch.delenv('OPENROUTER_MODEL', raising=False)
+        monkeypatch.delenv('OPENROUTER_MODELS', raising=False)
+
+        mock_response = MagicMock()
+        mock_response.status_code = 200
+        mock_response.json.return_value = {'choices': [{'message': {'content': '{"ok": true}'}}]}
+        mock_post.return_value = mock_response
+
+        client = GroqClient()
+        assert client.llm_provider == 'groq'
+        assert client.api_key == 'test_key'
+        assert client.base_url == 'https://api.groq.com/openai/v1/chat/completions'
+        assert client.model == client.fallback_chain[0]
+
+        result = client._make_request([{'role': 'user', 'content': 'test'}])
+
+        assert result is not None
+        mock_post.assert_called_once()
+        called_url = mock_post.call_args.args[0]
+        sent_headers = mock_post.call_args.kwargs['headers']
+        sent_payload = mock_post.call_args.kwargs['json']
+        assert called_url == 'https://api.groq.com/openai/v1/chat/completions'
+        assert sent_payload['model'] == client.fallback_chain[0]
+        assert sent_headers['Authorization'] == 'Bearer test_key'
+        assert 'HTTP-Referer' not in sent_headers
+        assert 'X-Title' not in sent_headers
+
+
 class TestAnalyzeStock:
     """測試股票分析功能"""
     
