@@ -44,7 +44,7 @@ jobs:
         env:
           PYTHONPATH: .
         run: |
-          pytest tests/unit/test_rules_cleaner.py -q
+          pytest -o addopts="" tests/unit/test_rules_cleaner.py -q
 
       - name: Execute Daily Analysis (Full Mode)
         env:
