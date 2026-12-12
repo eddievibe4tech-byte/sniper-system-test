@@ -237,7 +237,8 @@ def _extract_logic_block():
     其他 'const numOr'），請同步更新下方 start/end 關鍵字，否則本 parity
     測試會在難以追蹤的位置報錯。
     """
-    html = Path(__file__).resolve().parents[2].joinpath('index.html').read_text(encoding='utf-8')
+    # 前端 JS 已自 index.html 拆分至 assets/js/；三個邏輯函式位於 action-center.js
+    html = Path(__file__).resolve().parents[2].joinpath('assets/js/action-center.js').read_text(encoding='utf-8')
     start = html.index('const numOr')  # 三個邏輯函式共用的數字防護小工具
     end = html.index('function renderEntryTriggers', start)
     block = html[start:end]
