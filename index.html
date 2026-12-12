@@ -47,6 +47,10 @@
         /* 🆕 PR#173 review P3-1：中性盤整（未進入利率週期）時四點全灰無標示 → 加 neutral 樣式 */
         .step-neutral .step-dot{background:#f59e0b;color:#fff}
         .step-neutral .step-label{color:#b45309;font-weight:700}
+        /* 主分頁（Main Tabs）：頂部導覽列按鈕樣式；隱藏分頁以 Tailwind .hidden 控制 */
+        .tab-main{border:1px solid #e5e7eb;background:#fff;color:#374151;cursor:pointer;transition:background .15s,color .15s}
+        .tab-main:hover{background:#eff6ff}
+        .tab-main-active,.tab-main-active:hover{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
     </style>
 </head>
 <body class="bg-gray-100 p-4 md:p-8">
@@ -54,6 +58,16 @@
     <div id="action-alert-banner" class="hidden mb-6 p-4 rounded-lg shadow-md border-l-4 max-w-4xl mx-auto"></div>
     <!-- 🔄 結構翻轉警示條（data/market_regime.json，僅 regime_alert === true 時顯示；獨立節點，不干擾上方行動看板） -->
     <div id="regime-alert-banner" class="hidden mb-6 p-4 rounded-lg shadow-md bg-red-50 border-l-4 border-red-500 max-w-4xl mx-auto"></div>
+
+    <!-- 🔝 主分頁導覽列（置頂、手機可橫向捲動） -->
+    <nav id="main-tabs-nav" class="mb-4 overflow-x-auto whitespace-nowrap -mx-4 px-4 pb-2" aria-label="主功能分頁">
+        <div class="inline-flex gap-2 min-w-max">
+            <button type="button" id="main-tab-today" data-main-tab-btn="today" class="tab-main tab-main-active px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap flex items-center gap-1.5" onclick="switchMainTab('today')" aria-selected="true">⚡ 今日指揮</button>
+            <button type="button" id="main-tab-engines" data-main-tab-btn="engines" class="tab-main px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap flex items-center gap-1.5" onclick="switchMainTab('engines')" aria-selected="false">🎯 量化與觀察池</button>
+            <button type="button" id="main-tab-macro" data-main-tab-btn="macro" class="tab-main px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap flex items-center gap-1.5" onclick="switchMainTab('macro')" aria-selected="false">🌍 宏觀與配置</button>
+            <button type="button" id="main-tab-system" data-main-tab-btn="system" class="tab-main px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap flex items-center gap-1.5" onclick="switchMainTab('system')" aria-selected="false">⚙️ 系統與回測</button>
+        </div>
+    </nav>
 
     <div class="max-w-6xl mx-auto bg-white shadow-lg rounded-xl p-6">
         <div class="flex justify-between items-center mb-6">
@@ -66,13 +80,34 @@
             </button>
         </div>
 
-        <!-- 🔴 第一層：今日行動指揮中心 -->
-        <section class="bg-white border-2 border-yellow-400 rounded-xl p-5 mb-6 shadow">
-            <h2 class="text-xl font-bold text-gray-800 mb-3">⚡ 今日行動指揮中心 <span id="ac-updated" class="text-xs font-normal text-gray-500"></span></h2>
-            <div id="action-center" class="space-y-3"><p class="text-gray-400 text-sm">載入今日指令中...</p></div>
-        </section>
+        <!-- ========== 主分頁：today（今日指揮）========== -->
+        <div data-main-tab="today" class="main-tab-panel" role="tabpanel" aria-labelledby="main-tab-today">
+            <!-- 🔴 第一層：今日行動指揮中心 -->
+            <section class="bg-white border-2 border-yellow-400 rounded-xl p-5 mb-6 shadow">
+                <h2 class="text-xl font-bold text-gray-800 mb-3">⚡ 今日行動指揮中心 <span id="ac-updated" class="text-xs font-normal text-gray-500"></span></h2>
+                <div id="action-center" class="space-y-3"><p class="text-gray-400 text-sm">載入今日指令中...</p></div>
+            </section>
 
-        <!-- 🎯 特價獵人引擎 -->
+            <!-- 🎯 第三層：狙擊標的看板（Tabs） -->
+            <section class="bg-white border rounded-lg p-4 mb-6">
+                <!-- 🆕 PR#173 review P2-1：補回 #115 複製決策報告按鈕入口 -->
+                <div class="flex justify-between items-center mb-3">
+                    <h2 class="text-xl font-semibold">🎯 狙擊標的看板</h2>
+                    <button onclick="copyDecisionReport()" class="px-3 py-2 bg-blue-500 text-white rounded-lg text-sm hover:bg-blue-600">📋 複製決策報告</button>
+                </div>
+                <div id="sniper-tabs" class="mb-3"></div>
+                <div id="sniper-body" class="overflow-x-auto"></div>
+            </section>
+
+            <!-- 🚨 盤前速覽：持有成本停損/停利檢查（🆕 PR#173 review P2-2：買側已由指揮中心統一輸出，此處僅留賣側；內容由 renderTodayActionList 注入並掛載至指揮中心第 4 段） -->
+            <div id="today-action-card" class="hidden">
+                <div id="action-list-content"></div>
+            </div>
+        </div>
+
+        <!-- ========== 主分頁：engines（量化與觀察池）========== -->
+        <div data-main-tab="engines" class="main-tab-panel hidden" role="tabpanel" aria-labelledby="main-tab-engines">
+            <!-- 🎯 特價獵人引擎 -->
         <section class="bg-white border-2 border-orange-400 rounded-xl p-5 mb-6 shadow">
             <h2 class="text-xl font-bold text-gray-800 mb-3">🎯 特價獵人引擎 <span class="text-xs font-normal text-gray-500">（二八分批法）</span></h2>
             <p class="text-xs text-gray-600 mb-4">自動監控關注標的，計算特價區間（小特價 -3%、大特價 -6%~-8%），告訴你何時該出手。</p>
@@ -85,38 +120,6 @@
             <p class="text-xs text-gray-600 mb-4">確定性決策：大盤狀態機 → 風控狀態機 → 行為樹執行。無 LLM 幻覺。</p>
             <div id="decisions-card"><p class="text-gray-400 text-sm">載入決策數據中...</p></div>
         </section>
-
-        <!-- 📊 第二層：視覺化核心圖表 -->
-        <section class="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-6">
-            <div class="bg-white border rounded-lg p-4">
-                <h3 class="font-semibold text-gray-700 mb-3">🏦 宏觀利率週期</h3>
-                <div id="rate-stepper"></div>
-            </div>
-            <div class="bg-white border rounded-lg p-4">
-                <h3 class="font-semibold text-gray-700 mb-3">💰 定期定額鐵三角流向</h3>
-                <div style="height:190px"><canvas id="dca-donut"></canvas></div>
-            </div>
-            <div class="bg-white border rounded-lg p-4">
-                <h3 class="font-semibold text-gray-700 mb-3">🌡️ 跨市場 ETF 年線乖離</h3>
-                <div id="bias-bars"></div>
-            </div>
-        </section>
-
-        <!-- 🎯 第三層：狙擊標的看板（Tabs） -->
-        <section class="bg-white border rounded-lg p-4 mb-6">
-            <!-- 🆕 PR#173 review P2-1：補回 #115 複製決策報告按鈕入口 -->
-            <div class="flex justify-between items-center mb-3">
-                <h2 class="text-xl font-semibold">🎯 狙擊標的看板</h2>
-                <button onclick="copyDecisionReport()" class="px-3 py-2 bg-blue-500 text-white rounded-lg text-sm hover:bg-blue-600">📋 複製決策報告</button>
-            </div>
-            <div id="sniper-tabs" class="mb-3"></div>
-            <div id="sniper-body" class="overflow-x-auto"></div>
-        </section>
-
-        <!-- 🚨 盤前速覽：持有成本停損/停利檢查（🆕 PR#173 review P2-2：買側已由指揮中心統一輸出，此處僅留賣側；內容由 renderTodayActionList 注入並掛載至指揮中心第 4 段） -->
-        <div id="today-action-card" class="hidden">
-            <div id="action-list-content"></div>
-        </div>
 
         <!-- 📦 監控股票池 -->
         <div class="bg-white border rounded-lg p-4 mb-6">
@@ -167,63 +170,85 @@
             <p class="text-sm text-gray-500 mb-4">VIX × RSI 四象限：黃金買點 / 動量突破 / 極度危險；財報前 3 日不進新倉</p>
             <div id="us-table" class="overflow-x-auto"><p class="text-gray-500">載入中...</p></div>
         </div>
+        </div>
 
-        <!-- 💎 跨市場核心 ETF 抄底監控 & 美股價值淘金 -->
-        <div class="bg-white border rounded-lg p-5 mb-6 shadow-sm">
-            <div class="flex justify-between items-center mb-4">
-                <div>
-                    <h2 class="text-xl font-bold text-gray-800">🎯 跨市場 ETF 抄底雷達 & 價值淘金</h2>
-                    <p class="text-xs text-gray-500 mt-1">
-                        整合美/台核心 ETF 年線乖離與 Wilder's RSI(14)。個股篩選：Forward P/E &lt; 20, PEG &lt; 1.2, ROE &gt; 15%。
-                    </p>
+        <!-- ========== 主分頁：macro（宏觀與配置）========== -->
+        <div data-main-tab="macro" class="main-tab-panel hidden" role="tabpanel" aria-labelledby="main-tab-macro">
+            <!-- 📊 第二層：視覺化核心圖表 -->
+            <section class="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-6">
+                <div class="bg-white border rounded-lg p-4">
+                    <h3 class="font-semibold text-gray-700 mb-3">🏦 宏觀利率週期</h3>
+                    <div id="rate-stepper"></div>
+                </div>
+                <div class="bg-white border rounded-lg p-4">
+                    <h3 class="font-semibold text-gray-700 mb-3">💰 定期定額鐵三角流向</h3>
+                    <div style="height:190px"><canvas id="dca-donut"></canvas></div>
+                </div>
+                <div class="bg-white border rounded-lg p-4">
+                    <h3 class="font-semibold text-gray-700 mb-3">🌡️ 跨市場 ETF 年線乖離</h3>
+                    <div id="bias-bars"></div>
+                </div>
+            </section>
+
+            <!-- 💎 跨市場核心 ETF 抄底監控 & 美股價值淘金 -->
+            <div class="bg-white border rounded-lg p-5 mb-6 shadow-sm">
+                <div class="flex justify-between items-center mb-4">
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-800">🎯 跨市場 ETF 抄底雷達 & 價值淘金</h2>
+                        <p class="text-xs text-gray-500 mt-1">
+                            整合美/台核心 ETF 年線乖離與 Wilder's RSI(14)。個股篩選：Forward P/E &lt; 20, PEG &lt; 1.2, ROE &gt; 15%。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 6 大核心 ETF 監控矩陣 (美股4 + 台股2) -->
+                <div id="etf-monitor-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+                    <p class="text-gray-400 text-sm col-span-full">載入跨市場 ETF 便宜度指標中...</p>
+                </div>
+
+                <!-- 個股淘金表格 -->
+                <h3 class="text-md font-semibold text-gray-700 mb-2 border-t pt-4">💎 S&P 500 低估值優質個股 (GARP)</h3>
+                <div id="value-table" class="overflow-x-auto">
+                    <p class="text-gray-400 text-sm">載入數據中...</p>
                 </div>
             </div>
 
-            <!-- 6 大核心 ETF 監控矩陣 (美股4 + 台股2) -->
-            <div id="etf-monitor-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
-                <p class="text-gray-400 text-sm col-span-full">載入跨市場 ETF 便宜度指標中...</p>
-            </div>
-
-            <!-- 個股淘金表格 -->
-            <h3 class="text-md font-semibold text-gray-700 mb-2 border-t pt-4">💎 S&P 500 低估值優質個股 (GARP)</h3>
-            <div id="value-table" class="overflow-x-auto">
-                <p class="text-gray-400 text-sm">載入數據中...</p>
-            </div>
-        </div>
-
-        <!-- 🏦 美債降息週期引擎 -->
-        <div class="bg-white border rounded-lg p-5 mb-6 shadow-sm">
-            <div class="flex justify-between items-center mb-3">
-                <div>
-                    <h2 class="text-xl font-bold text-gray-800">🏦 美債降息週期引擎 (00697B / TLT)</h2>
-                    <p class="text-xs text-gray-500 mt-1">
-                        監控 10Y 殖利率與長債均線，判斷目前處於利率週期的哪一個階段，作為定期定額加減碼依據。
-                    </p>
+            <!-- 🏦 美債降息週期引擎 -->
+            <div class="bg-white border rounded-lg p-5 mb-6 shadow-sm">
+                <div class="flex justify-between items-center mb-3">
+                    <div>
+                        <h2 class="text-xl font-bold text-gray-800">🏦 美債降息週期引擎 (00697B / TLT)</h2>
+                        <p class="text-xs text-gray-500 mt-1">
+                            監控 10Y 殖利率與長債均線，判斷目前處於利率週期的哪一個階段，作為定期定額加減碼依據。
+                        </p>
+                    </div>
+                </div>
+                <div id="rate-cycle-card" class="p-4 rounded-lg border-2 border-gray-200 bg-gray-50">
+                    <p class="text-gray-400 text-sm">載入利率數據中...</p>
                 </div>
             </div>
-            <div id="rate-cycle-card" class="p-4 rounded-lg border-2 border-gray-200 bg-gray-50">
-                <p class="text-gray-400 text-sm">載入利率數據中...</p>
+
+            <!-- 💰 定期定額配置引擎（鐵三角＋拆單日曆＋低接燈號） -->
+            <div class="bg-white border rounded-lg p-5 mb-6 shadow-sm">
+                <h2 class="text-xl font-bold text-gray-800 mb-2">💰 定期定額配置引擎（鐵三角＋拆單日曆）</h2>
+                <div id="dca-card" class="p-4 rounded-lg border-2 border-blue-200 bg-blue-50"><p class="text-gray-400 text-sm">載入中...</p></div>
+            </div>
+
+            <!-- 🌍 宏觀資產配置 (Macro Allocator) — Issue #136 -->
+            <div class="bg-white border rounded-lg p-4 mb-6">
+                <h2 class="text-xl font-semibold mb-2">🌍 宏觀資產配置 (Macro Allocator)</h2>
+                <p class="text-xs text-gray-500 mb-3">確定性規則計算權重（SAA→TAA），AI 僅負責文字解讀；非投資建議。</p>
+                <div id="macro-box" class="text-sm text-gray-700 space-y-3">
+                    <p class="text-gray-500">載入中...</p>
+                </div>
             </div>
         </div>
 
-        <!-- 💰 定期定額配置引擎（鐵三角＋拆單日曆＋低接燈號） -->
-        <div class="bg-white border rounded-lg p-5 mb-6 shadow-sm">
-            <h2 class="text-xl font-bold text-gray-800 mb-2">💰 定期定額配置引擎（鐵三角＋拆單日曆）</h2>
-            <div id="dca-card" class="p-4 rounded-lg border-2 border-blue-200 bg-blue-50"><p class="text-gray-400 text-sm">載入中...</p></div>
-        </div>
-
-        <!-- 🌍 宏觀資產配置 (Macro Allocator) — Issue #136 -->
-        <div class="bg-white border rounded-lg p-4 mb-6">
-            <h2 class="text-xl font-semibold mb-2">🌍 宏觀資產配置 (Macro Allocator)</h2>
-            <p class="text-xs text-gray-500 mb-3">確定性規則計算權重（SAA→TAA），AI 僅負責文字解讀；非投資建議。</p>
-            <div id="macro-box" class="text-sm text-gray-700 space-y-3">
-                <p class="text-gray-500">載入中...</p>
-            </div>
-        </div>
-
-        <!-- ⚙️ 第四層：後台收折（系統效能與回測紀錄） -->
-        <details class="bg-white border rounded-lg p-4 mb-6">
-            <summary class="cursor-pointer font-semibold text-gray-700">⚙️ 系統效能與回測紀錄（點擊展開）</summary>
+        <!-- ========== 主分頁：system（系統與回測）========== -->
+        <div data-main-tab="system" class="main-tab-panel hidden" role="tabpanel" aria-labelledby="main-tab-system">
+        <!-- ⚙️ 第四層：後台收折（系統效能與回測紀錄；open：切到本分頁即直接展開） -->
+        <details open class="bg-white border rounded-lg p-4 mb-6">
+            <summary class="cursor-pointer font-semibold text-gray-700">⚙️ 系統效能與回測紀錄（點擊收合）</summary>
         <!-- 數據卡片區 -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
             <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
@@ -313,6 +338,7 @@
             </div>
         </div>
         </details>
+        </div>
     </div>
 
     <script>
@@ -1905,6 +1931,28 @@
 
         const esc = escapeHTML;
 
+        // ========== 主分頁（Main Tabs）切換 ==========
+        const MAIN_TAB_KEYS = ['today', 'engines', 'macro', 'system'];
+        const MAIN_TAB_STORAGE_KEY = 'sniper_main_tab';
+        function switchMainTab(tabKey) {
+            if (!MAIN_TAB_KEYS.includes(tabKey)) tabKey = 'today';
+            document.querySelectorAll('[data-main-tab]').forEach(p =>
+                p.classList.toggle('hidden', p.getAttribute('data-main-tab') !== tabKey));
+            document.querySelectorAll('[data-main-tab-btn]').forEach(b => {
+                const on = b.getAttribute('data-main-tab-btn') === tabKey;
+                b.classList.toggle('tab-main-active', on);
+                b.setAttribute('aria-selected', on ? 'true' : 'false');
+            });
+            try { localStorage.setItem(MAIN_TAB_STORAGE_KEY, tabKey); } catch (e) { /* 隱私模式略過 */ }
+            // 隱藏分頁內的 Chart/Canvas 寬度可能為 0，顯示後觸發 resize 重繪
+            requestAnimationFrame(() => window.dispatchEvent(new Event('resize')));
+        }
+        function initMainTabs() {
+            let saved = 'today';
+            try { saved = localStorage.getItem(MAIN_TAB_STORAGE_KEY) || 'today'; } catch (e) { /* 略過 */ }
+            switchMainTab(MAIN_TAB_KEYS.includes(saved) ? saved : 'today');
+        }
+
         // 🆕 PR#173 review P2-3：details 展開時觸發 resize，保險對策——
         //    Chart.js ResizeObserver 在關閉的 <details> 內初始為 0 高度，
         //    部分 CDN 版本不會自動修正，展開後手動派發 resize 事件讓圖表重算尺寸。
@@ -2569,6 +2617,7 @@
         // 🟠 P1 修正：使用安全的事件監聽器綁定，避免覆寫常數變數
         // 🆕 Issue #172：初始化重接——遵循「行動→視覺→標的→除錯」四層注意力漏斗順序
         document.addEventListener('DOMContentLoaded', async () => {
+            initMainTabs();                                             // 主分頁：還原上次分頁（預設 today）
             loadRegimeAlertBanner();                                    // 🔄 結構翻轉警示條（非阻塞，失敗靜默略過）
             bindDetailsResize();                                        // 🆕 PR#173 review P2-3：details 展開時 resize 保險
             await loadActionCenter();                                   // 第一層：行動指揮中心優先
