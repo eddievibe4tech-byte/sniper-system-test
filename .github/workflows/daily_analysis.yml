@@ -50,6 +50,9 @@ jobs:
         env:
           FINMIND_TOKEN: ${{ secrets.FINMIND_API_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'openrouter' }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_PRESET || '@preset/coding-free' }}
           ALPHA_VANTAGE_API_KEY: ${{ secrets.ALPHA_VANTAGE_API_KEY }}   # 🆕 第三層財報 fallback（免費 25 次/日，配額管控見 src/financial_cache.py）
         run: |
           python -m src.main --mode full   # ✅ 跑一次即可，內部會自動生成靜態報告
@@ -69,6 +72,9 @@ jobs:
       - name: Run Macro Allocator
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'openrouter' }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_PRESET || '@preset/coding-free' }}
         run: |
           python -m src.macro_allocator || echo "⚠️ macro allocator 失敗（不中斷主流程）"
 
