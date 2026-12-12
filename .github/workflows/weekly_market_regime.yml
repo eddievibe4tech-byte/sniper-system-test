@@ -40,5 +40,6 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "chore: update market_regime.json ($(date -u +'%Y-%m-%d'))"
+            git pull --rebase origin main || true
             git push
           fi

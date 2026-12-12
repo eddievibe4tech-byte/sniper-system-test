@@ -153,6 +153,7 @@ def main():
     }
 
     output_path = os.environ.get("MARKET_REGIME_OUTPUT", "market_regime.json")
+    os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(output_payload, f, ensure_ascii=False, indent=2)
 

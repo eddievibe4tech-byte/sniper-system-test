@@ -68,7 +68,7 @@ def call_openrouter_summary(new_items, regime_summary):
                     "model": model,
                     "messages": [{"role": "user", "content": prompt}],
                     "temperature": 0.2,
-                    "max_tokens": 500,
+                    "max_tokens": 1000,
                 }
             ).encode("utf-8")
             req = urllib.request.Request(

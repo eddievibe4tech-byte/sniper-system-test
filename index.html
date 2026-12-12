@@ -2129,8 +2129,10 @@
         }
         // 僅允許 http(s) 連結，避免 javascript: 等 URL 注入
         function safeHttpUrl(u) {
+            const raw = String(u || '').trim();
+            if (!/^https?:\/\//i.test(raw)) return '';
             try {
-                const parsed = new URL(String(u || ''), window.location.href);
+                const parsed = new URL(raw);
                 return (parsed.protocol === 'http:' || parsed.protocol === 'https:') ? parsed.href : '';
             } catch (e) { return ''; }
         }
