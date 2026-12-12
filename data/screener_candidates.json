@@ -4,14 +4,34 @@
       "code": "2382",
       "name": "廣達",
       "industry": "電腦及週邊設備業",
-      "revenue_yoy": 103.96,
+      "revenue_yoy": 91.89,
+      "inst_buy_days": 2,
+      "current_price": 261.5,
+      "ma20": 268.4,
+      "screened_at": "2026-12-12"
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "industry": "電子工業",
+      "revenue_yoy": 61.56,
       "inst_buy_days": 3,
-      "current_price": 270.0,
-      "ma20": 274.48,
-      "screened_at": "2026-12-04"
+      "current_price": 490.0,
+      "ma20": 530.1,
+      "screened_at": "2026-12-12"
+    },
+    {
+      "code": "4938",
+      "name": "和碩",
+      "industry": "電腦及週邊設備業",
+      "revenue_yoy": 31.73,
+      "inst_buy_days": 3,
+      "current_price": 80.1,
+      "ma20": 83.31,
+      "screened_at": "2026-12-12"
     }
   ],
-  "updated_at": "2026-12-04T19:40:52.500853",
+  "updated_at": "2026-12-12T04:04:53.570804",
   "rules_applied": "RELAXED (auto)",
   "error": null
 }
