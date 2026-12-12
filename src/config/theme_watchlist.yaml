@@ -8,6 +8,12 @@ themes:
       - symbol: 00770.TW # 範例，實際可能沒有此 ETF
         role: etf
         odd_lot_allowed: false
+      - symbol: 00875.TW # 國泰網路資安 ETF
+        role: etf
+        odd_lot_allowed: true
+      - symbol: CIBR # First Trust 資安 ETF
+        role: etf
+        odd_lot_allowed: false
   - theme_id: power_shortage
     seasonal_months: [6, 7, 8]
     stocks:
@@ -17,3 +23,9 @@ themes:
       - symbol: 9933.TW # 中鼎
         role: pick_and_shovel
         odd_lot_allowed: true
+      - symbol: 009805.TW # 台股電力相關 ETF
+        role: etf
+        odd_lot_allowed: true
+      - symbol: XLU # 美股公用事業 ETF
+        role: etf
+        odd_lot_allowed: false

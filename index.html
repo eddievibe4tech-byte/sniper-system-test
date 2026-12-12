@@ -52,6 +52,8 @@
 <body class="bg-gray-100 p-4 md:p-8">
     <!-- 🚨 今日緊急行動看板 (Action Banner) — Sprint 1.1 (#160) -->
     <div id="action-alert-banner" class="hidden mb-6 p-4 rounded-lg shadow-md border-l-4 max-w-4xl mx-auto"></div>
+    <!-- 🔄 結構翻轉警示條（data/market_regime.json，僅 regime_alert === true 時顯示；獨立節點，不干擾上方行動看板） -->
+    <div id="regime-alert-banner" class="hidden mb-6 p-4 rounded-lg shadow-md bg-red-50 border-l-4 border-red-500 max-w-4xl mx-auto"></div>
 
     <div class="max-w-6xl mx-auto bg-white shadow-lg rounded-xl p-6">
         <div class="flex justify-between items-center mb-6">
@@ -2080,11 +2082,14 @@
             if (!tabsEl) return;
             tabsEl.innerHTML =
                 [['now', `🟢 今日可進場 (${g.now.length})`], ['wait', `⏳ 等回踩/觀察 (${g.wait.length})`],
-                 ['avoid', `🔴 避開/超買 (${g.avoid.length})`], ['us', '🌍 美股動能/ETF']]
+                 ['avoid', `🔴 避開/超買 (${g.avoid.length})`], ['us', '🌍 美股動能/ETF'],
+                 ['regime', '🔄 結構輪動'], ['muse', '📡 Muse 情報']]
                 .map(([k, l]) => `<button class="tab ${k === activeTab ? 'tab-active' : ''}" onclick="switchTab('${k}')">${l}</button>`).join('');
             const body = document.getElementById('sniper-body');
             if (!body) return;
             if (activeTab === 'us') return renderUsTab(body);
+            if (activeTab === 'regime') return renderRegimeTab(body);
+            if (activeTab === 'muse') return renderMuseTab(body);
             const rows = g[activeTab];
             body.innerHTML = rows.length ? `<table class="min-w-full text-sm"><thead><tr class="text-gray-500 text-xs">
                 <th class="text-left">股票</th><th>現價/MA20</th><th>EV</th><th>建議</th><th class="w-64">進場尺規（停損→區間→停利）</th><th>狀態</th><th></th></tr></thead><tbody>` +
@@ -2107,6 +2112,172 @@
             const rows = (us && us.candidates || []).map(c => `<tr class="border-t"><td class="py-2"><b>${esc(c.symbol)}</b></td><td>$${c.price}</td><td>${esc(c.scenario)}</td><td>${esc(c.recommendation || '')}</td><td class="text-xs">${esc(c.stop_loss || '')}</td></tr>`).join('');
             const etfs = (vc && vc.etf_monitor || []).map(b => `<tr class="border-t"><td class="py-2"><b>${esc(b.symbol)}</b></td><td>$${b.price}</td><td>${esc(b.strategy || '')}</td><td>${b.bias_ma200_pct > 0 ? '+' : ''}${b.bias_ma200_pct}%</td><td class="text-xs">RSI ${b.rsi14}</td></tr>`).join('');
             body.innerHTML = `<table class="min-w-full text-sm"><thead><tr class="text-gray-500 text-xs"><th class="text-left">標的</th><th>價格</th><th>情境/策略</th><th>建議/乖離</th><th>停損/RSI</th></tr></thead><tbody>${rows}${etfs}</tbody></table>`;
+        }
+
+        // ==========================================
+        // 🔄 週末結構輪動（data/market_regime.json）＋ 📡 Muse 情報（data/muse_intel.json）
+        // 皆為新增函式；讀取失敗一律容錯，不影響既有分頁
+        // ==========================================
+        // 相容 generate_market_regime.py 實際輸出（all_sectors / fallen_angels_status）與初始骨架（sector_radar / fallen_angels）
+        function getRegimeSectors(d) {
+            const s = (d && (Array.isArray(d.sector_radar) && d.sector_radar.length ? d.sector_radar : d.all_sectors)) || [];
+            return Array.isArray(s) ? s : [];
+        }
+        function getRegimeFallenAngels(d) {
+            const f = (d && ((d.fallen_angels && Object.keys(d.fallen_angels).length) ? d.fallen_angels : d.fallen_angels_status)) || {};
+            return (f && typeof f === 'object') ? f : {};
+        }
+        // 僅允許 http(s) 連結，避免 javascript: 等 URL 注入
+        function safeHttpUrl(u) {
+            try {
+                const parsed = new URL(String(u || ''), window.location.href);
+                return (parsed.protocol === 'http:' || parsed.protocol === 'https:') ? parsed.href : '';
+            } catch (e) { return ''; }
+        }
+        const fmtSigned = (v) => (v == null || v === '' || isNaN(Number(v))) ? '-' : `${Number(v) > 0 ? '+' : ''}${fmtNum(v)}%`;
+
+        // Layer 1：結構翻轉警示條（僅 regime_alert === true 才顯示；失敗靜默略過）
+        async function loadRegimeAlertBanner() {
+            try {
+                const d = await fetchJSON('data/market_regime.json');
+                window.__regime = d;
+                const banner = document.getElementById('regime-alert-banner');
+                if (!banner || !d || d.regime_alert !== true) return;
+                const trig = Array.isArray(d.triggers) ? d.triggers : [];
+                banner.innerHTML = `<div class="flex items-start gap-2"><span class="text-xl">🚨</span><div>
+                    <div class="font-semibold text-red-800">結構翻轉警示：${esc(d.regime_status || '觸發重新布局警報')}</div>
+                    ${trig.length ? `<ul class="list-disc ml-5 mt-1 text-sm text-red-700">${trig.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+                    <div class="text-xs text-red-500 mt-1">更新：${esc(d.generated_at || '-')}（詳見「🔄 結構輪動」分頁）</div>
+                </div></div>`;
+                banner.classList.remove('hidden');
+            } catch (e) {
+                console.warn('market_regime.json 警示條略過:', e && e.message);
+            }
+        }
+
+        // 國泰證券執行紀律 + market_regime.json → 純文字（供貼給任意 LLM 做風控檢核）
+        function buildRegimeCopyText(d) {
+            const rr = (d && d.risk_rules) || {};
+            const lines = [
+                '【國泰證券執行紀律與風控提示詞】',
+                '請你扮演冷靜的風控顧問，僅依下方 market_regime.json 與執行紀律，檢核本週是否需調整持股；不得建議超出紀律的操作。',
+                '',
+                '【執行紀律】',
+                `1. 進場紀律：${rr.entry_discipline || '收盤 > 20MA 且 20MA 乖離率 < 8%'}`,
+                `2. 核心配置：${rr.core_target_pct || '75%-85% (VOO / VXUS / 00878)'}`,
+                `3. 黃金配置：${rr.gold_target_pct || '5%-10% (GLDM / 00635U)'}`,
+                `4. 衛星上限：${rr.satellite_p5_cap_pct || '15%-25%'}`,
+                `5. 國泰美股路徑：${rr.cathay_us_path || '國泰美股定期定額（手續費 0.1 美元，對齊每月 4/14/24 圈存日）'}`,
+                `6. 國泰台股路徑：${rr.cathay_tw_path || '台股盤中零股買賣，看即時五檔賣1（買進）/ 買1（賣出）參考價'}`,
+                '7. 大盤連續 3 日收盤跌破 20MA、或墜落天使多數跌破 60MA → 暫停加碼衛星，回歸核心配置。',
+                '',
+                '【market_regime.json】',
+                JSON.stringify(d || {}, null, 2)
+            ];
+            return lines.join('\n');
+        }
+        async function copyRegimeJson() {
+            let d = window.__regime;
+            if (!d) { try { d = await fetchJSON('data/market_regime.json'); window.__regime = d; } catch (e) { d = null; } }
+            if (!d) return alert('❌ 尚無結構輪動資料可複製');
+            const text = buildRegimeCopyText(d);
+            const done = () => alert('✅ 已複製 JSON + 國泰風控提示詞到剪貼簿');
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+            } else {
+                fallbackCopy(text, done);
+            }
+        }
+
+        async function renderRegimeTab(body) {
+            const token = ++__tabRenderToken;
+            body.innerHTML = '<p class="text-gray-500 text-sm p-4">載入中...</p>';
+            const d = await fetchJSON('data/market_regime.json').catch(() => null);
+            if (token !== __tabRenderToken || activeTab !== 'regime') return;
+            if (!d) { body.innerHTML = '<p class="text-gray-500 text-sm p-4">暫無結構輪動資料（data/market_regime.json 載入失敗）</p>'; return; }
+            window.__regime = d;
+
+            const trig = Array.isArray(d.triggers) ? d.triggers : [];
+            const head = `<div class="mb-3 p-3 rounded border ${d.regime_alert === true ? 'bg-red-50 border-red-300' : 'bg-gray-50'}">
+                <div class="flex flex-wrap justify-between items-center gap-2">
+                    <div><span class="font-bold">${esc(d.regime_status || '-')}</span>
+                        <span class="text-xs text-gray-500 ml-2">更新：${esc(d.generated_at || '尚未產生')}</span></div>
+                    <button onclick="copyRegimeJson()" class="px-3 py-1 bg-blue-500 text-white rounded-lg text-xs hover:bg-blue-600">📋 複製 JSON + 國泰風控提示詞</button>
+                </div>
+                ${trig.length ? `<ul class="list-disc ml-5 mt-2 text-sm text-gray-700">${trig.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '<p class="text-xs text-gray-500 mt-2">目前無觸發條件</p>'}
+            </div>`;
+
+            const sectors = getRegimeSectors(d).slice().sort((a, b) => (b.rs_vs_voo_pct ?? -Infinity) - (a.rs_vs_voo_pct ?? -Infinity));
+            const sectorTable = sectors.length ? `<table class="min-w-full text-sm mb-4"><thead><tr class="text-gray-500 text-xs">
+                <th class="text-left">#</th><th class="text-left">名稱</th><th>最新價</th><th>20MA</th><th>乖離率</th><th>20日報酬</th><th>RS vs VOO</th><th class="text-left">進場紀律判定</th></tr></thead><tbody>` +
+                sectors.map((s, i) => {
+                    const ok = s.actionable_buy === true;
+                    return `<tr class="border-t"><td class="py-2">${i + 1}</td><td><b>${esc(s.name || s.symbol)}</b> <span class="text-xs text-gray-400">${esc(s.symbol || '')}</span></td>
+                        <td class="text-center">${fmtNum(s.price)}</td><td class="text-center">${fmtNum(s.ma20)}</td>
+                        <td class="text-center">${fmtSigned(s.bias_20ma_pct)}</td><td class="text-center">${fmtSigned(s.ret_20d_pct)}</td>
+                        <td class="text-center font-bold ${(s.rs_vs_voo_pct || 0) >= 0 ? 'text-green-600' : 'text-red-600'}">${fmtSigned(s.rs_vs_voo_pct)}</td>
+                        <td class="text-xs ${ok ? 'text-green-700 font-semibold' : 'text-gray-600'}">${ok ? '✅ ' : '⏸ '}${esc(s.entry_note || '-')}</td></tr>`;
+                }).join('') + '</tbody></table>'
+                : '<p class="text-gray-500 text-sm p-2 mb-4">尚無產業雷達池資料（待週末掃描產出）</p>';
+
+            const fa = Object.entries(getRegimeFallenAngels(d));
+            const faHtml = fa.length ? `<div class="grid grid-cols-2 md:grid-cols-3 gap-2">` + fa.map(([sym, v]) => {
+                if (!v) return `<div class="p-2 border rounded text-sm bg-gray-50"><b>${esc(sym)}</b><div class="text-xs text-gray-400">無資料</div></div>`;
+                const above = v.above_60ma;
+                const cls = above === true ? 'bg-green-50 border-green-300' : above === false ? 'bg-red-50 border-red-300' : 'bg-gray-50';
+                return `<div class="p-2 border rounded text-sm ${cls}"><b>${esc(sym)}</b>
+                    <div class="text-xs">現價 ${fmtNum(v.price)} / 60MA ${fmtNum(v.ma60)}</div>
+                    <div class="text-xs font-semibold">${above === true ? '🟢 站上 60MA' : above === false ? '🔴 跌破 60MA' : '資料不足'}</div></div>`;
+            }).join('') + '</div>' : '<p class="text-gray-500 text-sm p-2">尚無墜落天使資料</p>';
+
+            body.innerHTML = head +
+                `<h4 class="font-bold text-sm mb-2">📊 產業雷達池 RS 排名</h4>${sectorTable}` +
+                `<h4 class="font-bold text-sm mb-2">👼 墜落天使 60MA 狀態（${fa.length} 檔）</h4>${faHtml}`;
+        }
+
+        async function renderMuseTab(body) {
+            const token = ++__tabRenderToken;
+            body.innerHTML = '<p class="text-gray-500 text-sm p-4">載入中...</p>';
+            let d = null;
+            try {
+                const res = await fetch(BASE + 'data/muse_intel.json?v=' + Date.now());
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                d = await res.json();
+            } catch (e) {
+                console.warn('muse_intel.json 載入失敗:', e && e.message);
+            }
+            if (token !== __tabRenderToken || activeTab !== 'muse') return;
+            if (!d) { body.innerHTML = '<p class="text-gray-500 text-sm p-4">暫無 Muse 情報（data/muse_intel.json 載入失敗）</p>'; return; }
+
+            const list = (arr) => Array.isArray(arr) && arr.length ? `<ul class="list-disc ml-5">${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<span class="text-gray-400">-</span>';
+            const g = d.latest_ai_digest;
+            const digest = g ? `<div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-2 text-sm">
+                    <div class="p-2 bg-green-50 rounded border border-green-200"><b class="text-green-700">📈 利多主題</b>${list(g.bullish_themes)}</div>
+                    <div class="p-2 bg-red-50 rounded border border-red-200"><b class="text-red-700">📉 利空風險</b>${list(g.bearish_risks)}</div>
+                    <div class="p-2 bg-blue-50 rounded border border-blue-200"><b class="text-blue-700">🎯 追蹤重點</b>${list(g.watchlist_focus)}</div></div>`
+                : '<p class="text-xs text-gray-500 mt-2">尚無 AI 摘要</p>';
+            const top = `<div class="mb-4 p-3 bg-gray-50 border rounded">
+                <div class="text-xs text-gray-500">更新：${esc(d.updated_at || '尚未同步')} ｜ AI 狀態：${esc(d.ai_status || '-')}</div>
+                <div class="font-bold mt-1">${g ? esc(g.headline || '（無標題）') : '🤖 AI 摘要尚未產生'}</div>${digest}</div>`;
+
+            const sentTag = (s) => {
+                const t = String(s || '中性');
+                if (/利多|bull|positive/i.test(t)) return `<span class="px-2 py-0.5 rounded text-xs bg-green-100 text-green-700">${esc(t)}</span>`;
+                if (/利空|bear|negative/i.test(t)) return `<span class="px-2 py-0.5 rounded text-xs bg-red-100 text-red-700">${esc(t)}</span>`;
+                return `<span class="px-2 py-0.5 rounded text-xs bg-gray-100 text-gray-600">${esc(t)}</span>`;
+            };
+            const items = Array.isArray(d.items) ? d.items : [];
+            const rows = items.length ? `<table class="min-w-full text-sm"><thead><tr class="text-gray-500 text-xs">
+                <th class="text-left">時間</th><th class="text-left">分類</th><th>情緒</th><th class="text-left">相關標的</th><th class="text-left">摘要</th><th>原文</th></tr></thead><tbody>` +
+                items.map(it => {
+                    const url = safeHttpUrl(it.url);
+                    return `<tr class="border-t align-top"><td class="py-2 whitespace-nowrap text-xs">${esc(it.received_at || '-')}</td>
+                        <td class="text-xs">${esc(it.category || '-')}</td><td class="text-center">${sentTag(it.sentiment)}</td>
+                        <td class="text-xs">${esc(it.tickers || '-')}</td><td>${esc(it.summary || '')}</td>
+                        <td class="text-center text-xs">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">原文 ↗</a>` : '-'}</td></tr>`;
+                }).join('') + '</tbody></table>'
+                : '<p class="text-gray-500 text-sm p-4">目前尚無情報項目</p>';
+            body.innerHTML = top + rows;
         }
 
         // 🆕 #115：複製決策報告（純文字格式，方便貼到 LINE/Notion）
@@ -2396,6 +2567,7 @@
         // 🟠 P1 修正：使用安全的事件監聽器綁定，避免覆寫常數變數
         // 🆕 Issue #172：初始化重接——遵循「行動→視覺→標的→除錯」四層注意力漏斗順序
         document.addEventListener('DOMContentLoaded', async () => {
+            loadRegimeAlertBanner();                                    // 🔄 結構翻轉警示條（非阻塞，失敗靜默略過）
             bindDetailsResize();                                        // 🆕 PR#173 review P2-3：details 展開時 resize 保險
             await loadActionCenter();                                   // 第一層：行動指揮中心優先
             await loadMacroVisuals();                                   // 第二層：Stepper／Donut／乖離條
