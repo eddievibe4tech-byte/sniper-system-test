@@ -23439,8 +23439,23 @@
         "volatility": 19.45,
         "rsi": 74.29
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -5.1,
+        "actual_return_pct": -5.1,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 0.69,
+        "net_pct": -5.6,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 2550.0
     },
     {
@@ -23484,8 +23499,23 @@
         "volatility": 55.81,
         "rsi": 69.17
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -16.54,
+        "actual_return_pct": -16.54,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -10.75,
+        "net_pct": -17.04,
+        "hurdle_pct": 3.93,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 1965.0
     },
     {
@@ -23529,8 +23559,23 @@
         "volatility": 54.26,
         "rsi": 54.04
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -10.34,
+        "actual_return_pct": -10.34,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -4.55,
+        "net_pct": -10.84,
+        "hurdle_pct": 3.82,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 4690.0
     },
     {
@@ -23574,8 +23619,23 @@
         "volatility": 23.69,
         "rsi": 50.0
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 3.59,
+        "actual_return_pct": 3.59,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 9.38,
+        "net_pct": 3.09,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 153.0
     },
     {
@@ -23619,8 +23679,23 @@
         "volatility": 16.59,
         "rsi": 51.52
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.82,
+        "actual_return_pct": -3.82,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 1.97,
+        "net_pct": -4.32,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 249.0
     },
     {
@@ -23664,8 +23739,23 @@
         "volatility": 17.39,
         "rsi": 27.94
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.38,
+        "actual_return_pct": -3.38,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.41,
+        "net_pct": -3.88,
+        "hurdle_pct": 2.0,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 325.5
     },
     {
@@ -23709,8 +23799,23 @@
         "volatility": 40.19,
         "rsi": 87.17
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -9.95,
+        "actual_return_pct": -9.95,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -4.16,
+        "net_pct": -10.45,
+        "hurdle_pct": 2.83,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 744.0
     },
     {
@@ -23754,8 +23859,23 @@
         "volatility": 53.09,
         "rsi": 60.31
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.49,
+        "actual_return_pct": -3.49,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.3,
+        "net_pct": -3.99,
+        "hurdle_pct": 3.74,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 3440.0
     },
     {
@@ -23799,8 +23919,23 @@
         "volatility": 24.21,
         "rsi": 56.88
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.35,
+        "actual_return_pct": -3.35,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.44,
+        "net_pct": -3.85,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 71.7
     },
     {
@@ -23844,8 +23979,23 @@
         "volatility": 19.4,
         "rsi": 41.86
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -6.94,
+        "actual_return_pct": -6.94,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -1.15,
+        "net_pct": -7.44,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 692.0
     },
     {
@@ -23889,8 +24039,23 @@
         "volatility": 45.43,
         "rsi": 55.67
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -10.85,
+        "actual_return_pct": -10.85,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -5.06,
+        "net_pct": -11.35,
+        "hurdle_pct": 3.2,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 147.5
     },
     {
@@ -23934,8 +24099,23 @@
         "volatility": 21.29,
         "rsi": 41.38
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 4.09,
+        "actual_return_pct": 4.09,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 9.88,
+        "net_pct": 3.59,
+        "hurdle_pct": 2.0,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 110.0
     },
     {
@@ -23979,8 +24159,23 @@
         "volatility": 9.89,
         "rsi": 65.0
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 5.46,
+        "actual_return_pct": 5.46,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 11.25,
+        "net_pct": 4.96,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 146.5
     },
     {
@@ -24024,8 +24219,23 @@
         "volatility": 11.92,
         "rsi": 62.5
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 2.9,
+        "actual_return_pct": 2.9,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-09+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 8.69,
+        "net_pct": 2.4,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 18.95
     },
     {
@@ -24069,8 +24279,23 @@
         "volatility": 19.45,
         "rsi": 74.29
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -5.1,
+        "actual_return_pct": -5.1,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 0.69,
+        "net_pct": -5.6,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 2550.0
     },
     {
@@ -24114,8 +24339,23 @@
         "volatility": 55.81,
         "rsi": 69.17
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -16.54,
+        "actual_return_pct": -16.54,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -10.75,
+        "net_pct": -17.04,
+        "hurdle_pct": 3.93,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 1965.0
     },
     {
@@ -24159,8 +24399,23 @@
         "volatility": 54.26,
         "rsi": 54.04
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -10.34,
+        "actual_return_pct": -10.34,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -4.55,
+        "net_pct": -10.84,
+        "hurdle_pct": 3.82,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 4690.0
     },
     {
@@ -24204,8 +24459,23 @@
         "volatility": 23.69,
         "rsi": 50.0
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 3.59,
+        "actual_return_pct": 3.59,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 9.38,
+        "net_pct": 3.09,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 153.0
     },
     {
@@ -24249,8 +24519,23 @@
         "volatility": 16.59,
         "rsi": 51.52
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.82,
+        "actual_return_pct": -3.82,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 1.97,
+        "net_pct": -4.32,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 249.0
     },
     {
@@ -24294,8 +24579,23 @@
         "volatility": 17.39,
         "rsi": 27.94
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.38,
+        "actual_return_pct": -3.38,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.41,
+        "net_pct": -3.88,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 325.5
     },
     {
@@ -24339,8 +24639,23 @@
         "volatility": 40.19,
         "rsi": 87.17
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -9.95,
+        "actual_return_pct": -9.95,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -4.16,
+        "net_pct": -10.45,
+        "hurdle_pct": 2.83,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 744.0
     },
     {
@@ -24384,8 +24699,23 @@
         "volatility": 53.09,
         "rsi": 60.31
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.49,
+        "actual_return_pct": -3.49,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.3,
+        "net_pct": -3.99,
+        "hurdle_pct": 3.74,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 3440.0
     },
     {
@@ -24429,8 +24759,23 @@
         "volatility": 24.21,
         "rsi": 56.88
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.35,
+        "actual_return_pct": -3.35,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.44,
+        "net_pct": -3.85,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 71.7
     },
     {
@@ -24474,8 +24819,23 @@
         "volatility": 19.4,
         "rsi": 41.86
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -6.94,
+        "actual_return_pct": -6.94,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -1.15,
+        "net_pct": -7.44,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 692.0
     },
     {
@@ -24519,8 +24879,23 @@
         "volatility": 45.43,
         "rsi": 55.67
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -10.85,
+        "actual_return_pct": -10.85,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -5.06,
+        "net_pct": -11.35,
+        "hurdle_pct": 3.2,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 147.5
     },
     {
@@ -24564,8 +24939,23 @@
         "volatility": 21.29,
         "rsi": 41.38
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 4.09,
+        "actual_return_pct": 4.09,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 9.88,
+        "net_pct": 3.59,
+        "hurdle_pct": 2.0,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 110.0
     },
     {
@@ -24609,8 +24999,23 @@
         "volatility": 9.89,
         "rsi": 65.0
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 5.46,
+        "actual_return_pct": 5.46,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 11.25,
+        "net_pct": 4.96,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 146.5
     },
     {
@@ -24654,8 +25059,23 @@
         "volatility": 11.92,
         "rsi": 62.5
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 2.9,
+        "actual_return_pct": 2.9,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-11+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 8.69,
+        "net_pct": 2.4,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 18.95
     },
     {
@@ -24699,8 +25119,23 @@
         "volatility": 19.34,
         "rsi": 68.25
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -4.72,
+        "actual_return_pct": -4.72,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 1.07,
+        "net_pct": -5.22,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 2540.0
     },
     {
@@ -24744,8 +25179,23 @@
         "volatility": 50.46,
         "rsi": 65.25
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -13.68,
+        "actual_return_pct": -13.68,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -7.89,
+        "net_pct": -14.18,
+        "hurdle_pct": 3.55,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 1900.0
     },
     {
@@ -24789,8 +25239,23 @@
         "volatility": 53.96,
         "rsi": 53.1
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -9.08,
+        "actual_return_pct": -9.08,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -3.29,
+        "net_pct": -9.58,
+        "hurdle_pct": 3.8,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 4625.0
     },
     {
@@ -24834,8 +25299,23 @@
         "volatility": 26.49,
         "rsi": 64.0
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 0.0,
+        "actual_return_pct": 0.0,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 5.79,
+        "net_pct": -0.5,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 158.5
     },
     {
@@ -24879,8 +25359,23 @@
         "volatility": 17.76,
         "rsi": 41.43
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -2.04,
+        "actual_return_pct": -2.04,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 3.75,
+        "net_pct": -2.54,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 244.5
     },
     {
@@ -24924,8 +25419,23 @@
         "volatility": 16.72,
         "rsi": 17.65
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -2.33,
+        "actual_return_pct": -2.33,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 3.46,
+        "net_pct": -2.83,
+        "hurdle_pct": 2.0,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 322.0
     },
     {
@@ -24969,8 +25479,23 @@
         "volatility": 40.53,
         "rsi": 87.76
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -12.07,
+        "actual_return_pct": -12.07,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -6.28,
+        "net_pct": -12.57,
+        "hurdle_pct": 2.85,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 762.0
     },
     {
@@ -25014,8 +25539,23 @@
         "volatility": 52.7,
         "rsi": 57.52
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -1.92,
+        "actual_return_pct": -1.92,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 3.87,
+        "net_pct": -2.42,
+        "hurdle_pct": 3.71,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 3385.0
     },
     {
@@ -25059,8 +25599,23 @@
         "volatility": 24.14,
         "rsi": 53.92
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.35,
+        "actual_return_pct": -3.35,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.44,
+        "net_pct": -3.85,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 71.7
     },
     {
@@ -25104,8 +25659,23 @@
         "volatility": 24.74,
         "rsi": 58.12
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -11.05,
+        "actual_return_pct": -11.05,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -5.26,
+        "net_pct": -11.55,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 724.0
     },
     {
@@ -25149,8 +25719,23 @@
         "volatility": 45.74,
         "rsi": 47.78
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -9.62,
+        "actual_return_pct": -9.62,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -3.83,
+        "net_pct": -10.12,
+        "hurdle_pct": 3.22,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 145.5
     },
     {
@@ -25194,8 +25779,23 @@
         "volatility": 23.48,
         "rsi": 52.94
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 1.33,
+        "actual_return_pct": 1.33,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 7.12,
+        "net_pct": 0.83,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 113.0
     },
     {
@@ -25239,8 +25839,23 @@
         "volatility": 9.89,
         "rsi": 58.82
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 5.46,
+        "actual_return_pct": 5.46,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 11.25,
+        "net_pct": 4.96,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 146.5
     },
     {
@@ -25284,8 +25899,23 @@
         "volatility": 12.62,
         "rsi": 67.86
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 1.56,
+        "actual_return_pct": 1.56,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -5.79,
+        "window": "2026-10-12+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 7.35,
+        "net_pct": 1.06,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 19.2
     },
     {
@@ -25329,8 +25959,23 @@
         "volatility": 19.83,
         "rsi": 54.55
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -2.81,
+        "actual_return_pct": -2.81,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 1.48,
+        "net_pct": -3.31,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 2490.0
     },
     {
@@ -25374,8 +26019,23 @@
         "volatility": 55.62,
         "rsi": 52.56
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -8.45,
+        "actual_return_pct": -8.45,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -4.16,
+        "net_pct": -8.95,
+        "hurdle_pct": 3.92,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 1775.0
     },
     {
@@ -25419,8 +26079,23 @@
         "volatility": 53.51,
         "rsi": 45.14
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -8.51,
+        "actual_return_pct": -8.51,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -4.22,
+        "net_pct": -9.01,
+        "hurdle_pct": 3.77,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 4525.0
     },
     {
@@ -25464,8 +26139,23 @@
         "volatility": 26.54,
         "rsi": 68.63
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -0.94,
+        "actual_return_pct": -0.94,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 3.35,
+        "net_pct": -1.44,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 160.0
     },
     {
@@ -25509,8 +26199,23 @@
         "volatility": 18.46,
         "rsi": 36.71
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 4.17,
+        "actual_return_pct": 4.17,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 8.46,
+        "net_pct": 3.67,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 240.0
     },
     {
@@ -25554,8 +26259,23 @@
         "volatility": 16.78,
         "rsi": 20.59
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 1.7,
+        "actual_return_pct": 1.7,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 5.99,
+        "net_pct": 1.2,
+        "hurdle_pct": 2.0,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 323.0
     },
     {
@@ -25599,8 +26319,23 @@
         "volatility": 36.78,
         "rsi": 76.29
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -7.57,
+        "actual_return_pct": -7.57,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -3.28,
+        "net_pct": -8.07,
+        "hurdle_pct": 2.59,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 740.0
     },
     {
@@ -25644,8 +26379,23 @@
         "volatility": 53.08,
         "rsi": 43.7
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -1.37,
+        "actual_return_pct": -1.37,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.92,
+        "net_pct": -1.87,
+        "hurdle_pct": 3.74,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 3280.0
     },
     {
@@ -25689,8 +26439,23 @@
         "volatility": 25.73,
         "rsi": 50.93
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 1.29,
+        "actual_return_pct": 1.29,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 5.58,
+        "net_pct": 0.79,
+        "hurdle_pct": 2.0,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 69.7
     },
     {
@@ -25734,8 +26499,23 @@
         "volatility": 40.62,
         "rsi": 32.1
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -5.58,
+        "actual_return_pct": -5.58,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -1.29,
+        "net_pct": -6.08,
+        "hurdle_pct": 2.86,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 663.0
     },
     {
@@ -25779,8 +26559,23 @@
         "volatility": 46.65,
         "rsi": 32.1
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -9.54,
+        "actual_return_pct": -9.54,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -5.25,
+        "net_pct": -10.04,
+        "hurdle_pct": 3.29,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 141.5
     },
     {
@@ -25824,8 +26619,23 @@
         "volatility": 23.87,
         "rsi": 61.76
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -0.44,
+        "actual_return_pct": -0.44,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 3.85,
+        "net_pct": -0.94,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 114.5
     },
     {
@@ -25869,8 +26679,23 @@
         "volatility": 10.15,
         "rsi": 63.16
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 4.05,
+        "actual_return_pct": 4.05,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 8.34,
+        "net_pct": 3.55,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 148.0
     },
     {
@@ -25914,8 +26739,23 @@
         "volatility": 11.98,
         "rsi": 64.29
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 2.35,
+        "actual_return_pct": 2.35,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -4.29,
+        "window": "2026-10-14+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 6.64,
+        "net_pct": 1.85,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 19.15
     },
     {
@@ -25959,8 +26799,23 @@
         "volatility": 19.08,
         "rsi": 51.61
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -4.22,
+        "actual_return_pct": -4.22,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -2.38,
+        "net_pct": -4.72,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 2490.0
     },
     {
@@ -26004,8 +26859,23 @@
         "volatility": 55.59,
         "rsi": 43.08
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -12.61,
+        "actual_return_pct": -12.61,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -10.77,
+        "net_pct": -13.11,
+        "hurdle_pct": 3.92,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 1785.0
     },
     {
@@ -26049,8 +26919,23 @@
         "volatility": 53.62,
         "rsi": 33.84
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -10.39,
+        "actual_return_pct": -10.39,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -8.55,
+        "net_pct": -10.89,
+        "hurdle_pct": 3.78,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 4475.0
     },
     {
@@ -26094,8 +26979,23 @@
         "volatility": 23.43,
         "rsi": 63.64
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -1.25,
+        "actual_return_pct": -1.25,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 0.59,
+        "net_pct": -1.75,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 160.5
     },
     {
@@ -26139,8 +27039,23 @@
         "volatility": 19.13,
         "rsi": 41.67
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 0.82,
+        "actual_return_pct": 0.82,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.66,
+        "net_pct": 0.32,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 243.0
     },
     {
@@ -26184,8 +27099,23 @@
         "volatility": 16.36,
         "rsi": 16.92
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -0.31,
+        "actual_return_pct": -0.31,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 1.53,
+        "net_pct": -0.81,
+        "hurdle_pct": 2.0,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 323.0
     },
     {
@@ -26229,8 +27159,23 @@
         "volatility": 36.03,
         "rsi": 73.86
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -12.45,
+        "actual_return_pct": -12.45,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -10.61,
+        "net_pct": -12.95,
+        "hurdle_pct": 2.54,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 747.0
     },
     {
@@ -26274,8 +27219,23 @@
         "volatility": 52.85,
         "rsi": 45.87
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -5.13,
+        "actual_return_pct": -5.13,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -3.29,
+        "net_pct": -5.63,
+        "hurdle_pct": 3.72,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 3315.0
     },
     {
@@ -26319,8 +27279,23 @@
         "volatility": 26.15,
         "rsi": 57.76
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -1.69,
+        "actual_return_pct": -1.69,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 0.15,
+        "net_pct": -2.19,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 70.9
     },
     {
@@ -26364,8 +27339,23 @@
         "volatility": 42.97,
         "rsi": 42.47
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -10.87,
+        "actual_return_pct": -10.87,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -9.03,
+        "net_pct": -11.37,
+        "hurdle_pct": 3.03,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 690.0
     },
     {
@@ -26409,8 +27399,23 @@
         "volatility": 46.37,
         "rsi": 31.25
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -11.62,
+        "actual_return_pct": -11.62,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -9.78,
+        "net_pct": -12.12,
+        "hurdle_pct": 3.27,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 142.0
     },
     {
@@ -26454,8 +27459,23 @@
         "volatility": 23.14,
         "rsi": 53.33
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -0.44,
+        "actual_return_pct": -0.44,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 1.4,
+        "net_pct": -0.94,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 114.0
     },
     {
@@ -26499,8 +27519,23 @@
         "volatility": 9.16,
         "rsi": 72.22
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 6.4,
+        "actual_return_pct": 6.4,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 8.24,
+        "net_pct": 5.9,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 148.5
     },
     {
@@ -26544,8 +27579,23 @@
         "volatility": 13.3,
         "rsi": 75.76
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 0.26,
+        "actual_return_pct": 0.26,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -1.84,
+        "window": "2026-10-15+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.1,
+        "net_pct": -0.24,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 19.5
     },
     {
@@ -26589,8 +27639,23 @@
         "volatility": 20.79,
         "rsi": 47.06
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -1.64,
+        "actual_return_pct": -1.64,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 0.56,
+        "net_pct": -2.14,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 2440.0
     },
     {
@@ -26634,8 +27699,23 @@
         "volatility": 64.66,
         "rsi": 32.69
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -7.36,
+        "actual_return_pct": -7.36,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -5.16,
+        "net_pct": -7.86,
+        "hurdle_pct": 4.55,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 1630.0
     },
     {
@@ -26679,8 +27759,23 @@
         "volatility": 58.77,
         "rsi": 21.73
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -4.92,
+        "actual_return_pct": -4.92,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -2.72,
+        "net_pct": -5.42,
+        "hurdle_pct": 4.14,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 4165.0
     },
     {
@@ -26724,8 +27819,23 @@
         "volatility": 22.16,
         "rsi": 60.87
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 1.57,
+        "actual_return_pct": 1.57,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 3.77,
+        "net_pct": 1.07,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 159.5
     },
     {
@@ -26769,8 +27879,23 @@
         "volatility": 19.59,
         "rsi": 34.12
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 3.34,
+        "actual_return_pct": 3.34,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 5.54,
+        "net_pct": 2.84,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 239.5
     },
     {
@@ -26814,8 +27939,23 @@
         "volatility": 17.68,
         "rsi": 15.07
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 3.48,
+        "actual_return_pct": 3.48,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 5.68,
+        "net_pct": 2.98,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 316.5
     },
     {
@@ -26859,8 +27999,23 @@
         "volatility": 53.28,
         "rsi": 45.45
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.27,
+        "actual_return_pct": -3.27,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -1.07,
+        "net_pct": -3.77,
+        "hurdle_pct": 3.75,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 673.0
     },
     {
@@ -26904,8 +28059,23 @@
         "volatility": 54.77,
         "rsi": 39.22
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 1.46,
+        "actual_return_pct": 1.46,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 3.66,
+        "net_pct": 0.96,
+        "hurdle_pct": 3.86,
+        "criteria": "avoid:net<=0&alpha<=0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 3085.0
     },
     {
@@ -26949,8 +28119,23 @@
         "volatility": 26.8,
         "rsi": 52.34
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -0.29,
+        "actual_return_pct": -0.29,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 1.91,
+        "net_pct": -0.79,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 69.2
     },
     {
@@ -26994,8 +28179,23 @@
         "volatility": 48.34,
         "rsi": 35.75
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -9.86,
+        "actual_return_pct": -9.86,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -7.66,
+        "net_pct": -10.36,
+        "hurdle_pct": 3.4,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 649.0
     },
     {
@@ -27039,8 +28239,23 @@
         "volatility": 50.6,
         "rsi": 20.88
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -8.24,
+        "actual_return_pct": -8.24,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -6.04,
+        "net_pct": -8.74,
+        "hurdle_pct": 3.56,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 133.5
     },
     {
@@ -27084,8 +28299,23 @@
         "volatility": 21.49,
         "rsi": 55.17
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 0.44,
+        "actual_return_pct": 0.44,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.64,
+        "net_pct": -0.06,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 113.5
     },
     {
@@ -27129,8 +28359,23 @@
         "volatility": 12.7,
         "rsi": 80.0
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 3.61,
+        "actual_return_pct": 3.61,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 5.81,
+        "net_pct": 3.11,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 152.5
     },
     {
@@ -27174,8 +28419,23 @@
         "volatility": 13.92,
         "rsi": 65.79
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 2.6,
+        "actual_return_pct": 2.6,
+        "benchmark": "0050",
+        "benchmark_ret_pct": -2.2,
+        "window": "2026-10-16+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 4.8,
+        "net_pct": 2.1,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 19.25
     },
     {
@@ -27219,8 +28479,23 @@
         "volatility": 21.04,
         "rsi": 37.5
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 0.21,
+        "actual_return_pct": 0.21,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -0.25,
+        "net_pct": -0.29,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 2420.0
     },
     {
@@ -27264,8 +28539,23 @@
         "volatility": 63.98,
         "rsi": 33.12
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -5.2,
+        "actual_return_pct": -5.2,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -5.66,
+        "net_pct": -5.7,
+        "hurdle_pct": 4.51,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 1635.0
     },
     {
@@ -27309,8 +28599,23 @@
         "volatility": 58.64,
         "rsi": 25.07
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -0.35,
+        "actual_return_pct": -0.35,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": -0.81,
+        "net_pct": -0.85,
+        "hurdle_pct": 4.13,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 4250.0
     },
     {
@@ -27354,8 +28659,23 @@
         "volatility": 22.11,
         "rsi": 68.09
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -0.31,
+        "actual_return_pct": -0.31,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -0.77,
+        "net_pct": -0.81,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 161.5
     },
     {
@@ -27399,8 +28719,23 @@
         "volatility": 20.77,
         "rsi": 36.36
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 3.07,
+        "actual_return_pct": 3.07,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.61,
+        "net_pct": 2.57,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 244.0
     },
     {
@@ -27444,8 +28779,23 @@
         "volatility": 16.75,
         "rsi": 26.51
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 2.48,
+        "actual_return_pct": 2.48,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 2.02,
+        "net_pct": 1.98,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 322.0
     },
     {
@@ -27489,8 +28839,23 @@
         "volatility": 53.07,
         "rsi": 45.05
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 3.58,
+        "actual_return_pct": 3.58,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 3.12,
+        "net_pct": 3.08,
+        "hurdle_pct": 3.74,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 671.0
     },
     {
@@ -27534,8 +28899,23 @@
         "volatility": 60.5,
         "rsi": 45.05
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.02,
+        "actual_return_pct": -3.02,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -3.48,
+        "net_pct": -3.52,
+        "hurdle_pct": 4.26,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 3315.0
     },
     {
@@ -27579,8 +28959,23 @@
         "volatility": 26.14,
         "rsi": 54.14
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 0.72,
+        "actual_return_pct": 0.72,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 0.26,
+        "net_pct": 0.22,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
       "entry_price": 69.7
     },
     {
@@ -27624,8 +29019,23 @@
         "volatility": 48.01,
         "rsi": 39.09
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -9.76,
+        "actual_return_pct": -9.76,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -10.22,
+        "net_pct": -10.26,
+        "hurdle_pct": 3.38,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 656.0
     },
     {
@@ -27669,8 +29079,23 @@
         "volatility": 49.53,
         "rsi": 20.65
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -3.76,
+        "actual_return_pct": -3.76,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -4.22,
+        "net_pct": -4.26,
+        "hurdle_pct": 3.49,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 133.0
     },
     {
@@ -27714,8 +29139,23 @@
         "volatility": 21.4,
         "rsi": 63.64
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": -0.43,
+        "actual_return_pct": -0.43,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": -0.89,
+        "net_pct": -0.93,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 116.0
     },
     {
@@ -27759,8 +29199,23 @@
         "volatility": 12.64,
         "rsi": 80.0
       },
-      "actual_result": null,
-      "accuracy": null,
+      "actual_result": {
+        "profit_pct": 2.29,
+        "actual_return_pct": 2.29,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": false,
+        "alpha_pct": 1.83,
+        "net_pct": 1.79,
+        "hurdle_pct": 2.0,
+        "criteria": "buy:net>hurdle&alpha>0",
+        "criteria_version": 2
+      },
+      "accuracy": 0,
       "entry_price": 153.0
     },
     {
@@ -27804,14 +29259,659 @@
         "volatility": 14.77,
         "rsi": 70.45
       },
+      "actual_result": {
+        "profit_pct": 1.02,
+        "actual_return_pct": 1.02,
+        "benchmark": "0050",
+        "benchmark_ret_pct": 0.46,
+        "window": "2026-10-17+5td",
+        "horizon_days": 5,
+        "auto": true,
+        "verified_at": "2026-12-12T16:19:02.084638+08:00",
+        "was_correct": true,
+        "alpha_pct": 0.56,
+        "net_pct": 0.52,
+        "hurdle_pct": 2.0,
+        "criteria": "wait:|alpha|<=band&net<hurdle",
+        "criteria_version": 2
+      },
+      "accuracy": 1,
+      "entry_price": 19.55
+    },
+    {
+      "id": "20261212-2330",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2330",
+      "stock_name": "台積電",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2330",
+        "name": "台積電",
+        "industry": "半導體",
+        "regime": "震盪",
+        "revenue_yoy": -4.26,
+        "gross_margin": 65.85,
+        "net_margin": 51.54,
+        "eps": 98.24,
+        "inst_buy_days": 0,
+        "margin_change": -371,
+        "change_5d": -11.06,
+        "volatility": 55.95,
+        "ma5": 2102.0,
+        "ma20": 2167.5,
+        "rsi": 48.68,
+        "macd": -21.47,
+        "price_above_ma20": false,
+        "current_price": 2010.0,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 36,
+        "recommendation": "避開",
+        "reason": "跌破20MA且5日重挫，法人無連買波動高",
+        "stock_code": "2330",
+        "stock_name": "台積電",
+        "industry": "半導體",
+        "close_price": 2010.0,
+        "change_5d": -11.06,
+        "volatility": 55.95,
+        "rsi": 48.68
+      },
       "actual_result": null,
       "accuracy": null,
-      "entry_price": 19.55
+      "entry_price": 2010.0
+    },
+    {
+      "id": "20261212-2308",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2308",
+        "name": "台達電",
+        "industry": "電子",
+        "regime": "震盪",
+        "revenue_yoy": -3.63,
+        "gross_margin": 35.27,
+        "net_margin": 13.79,
+        "eps": 33.3,
+        "inst_buy_days": 0,
+        "margin_change": -159,
+        "change_5d": -20.42,
+        "volatility": 99.66,
+        "ma5": 1039.0,
+        "ma20": 1079.75,
+        "rsi": 47.41,
+        "macd": -13.1,
+        "price_above_ma20": false,
+        "current_price": 955.0,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 38,
+        "recommendation": "避開",
+        "reason": "股價嚴重偏離均線，法人未進場，波動極大，震盪市宜避開",
+        "stock_code": "2308",
+        "stock_name": "台達電",
+        "industry": "電子",
+        "close_price": 955.0,
+        "change_5d": -20.42,
+        "volatility": 99.66,
+        "rsi": 47.41
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 955.0
+    },
+    {
+      "id": "20261212-2454",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2454",
+      "stock_name": "聯發科",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2454",
+        "name": "聯發科",
+        "industry": "半導體",
+        "regime": "震盪",
+        "revenue_yoy": 29.95,
+        "gross_margin": 46.24,
+        "net_margin": 16.18,
+        "eps": 62.17,
+        "inst_buy_days": 0,
+        "margin_change": -30,
+        "change_5d": -9.48,
+        "volatility": 99.59,
+        "ma5": 3677.0,
+        "ma20": 3786.0,
+        "rsi": 46.2,
+        "macd": -25.07,
+        "price_above_ma20": false,
+        "current_price": 3485.0,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 42,
+        "recommendation": "觀望",
+        "reason": "跌破20MA、法人零連買、波動99%過高，僅觀望",
+        "stock_code": "2454",
+        "stock_name": "聯發科",
+        "industry": "半導體",
+        "close_price": 3485.0,
+        "change_5d": -9.48,
+        "volatility": 99.59,
+        "rsi": 46.2
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 3485.0
+    },
+    {
+      "id": "20261212-2881",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2881",
+      "stock_name": "富邦金",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2881",
+        "name": "富邦金",
+        "industry": "金融",
+        "regime": "震盪",
+        "revenue_yoy": -36.56,
+        "gross_margin": null,
+        "net_margin": null,
+        "eps": 10.08,
+        "inst_buy_days": 0,
+        "margin_change": -386,
+        "change_5d": -9.2,
+        "volatility": 63.3,
+        "ma5": 123.1,
+        "ma20": 136.12,
+        "rsi": 39.09,
+        "macd": -7.42,
+        "price_above_ma20": false,
+        "current_price": 118.5,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 35,
+        "recommendation": "避開",
+        "reason": "股價遠離均線、法人未進場、波動率過高、震盪市缺乏支撐",
+        "stock_code": "2881",
+        "stock_name": "富邦金",
+        "industry": "金融",
+        "close_price": 118.5,
+        "change_5d": -9.2,
+        "volatility": 63.3,
+        "rsi": 39.09
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 118.5
+    },
+    {
+      "id": "20261212-2317",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2317",
+      "stock_name": "鴻海",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2317",
+        "name": "鴻海",
+        "industry": "電子",
+        "regime": "震盪",
+        "revenue_yoy": -3.41,
+        "gross_margin": 6.04,
+        "net_margin": 2.64,
+        "eps": 16.53,
+        "inst_buy_days": 1,
+        "margin_change": -1681,
+        "change_5d": -7.62,
+        "volatility": 62.79,
+        "ma5": 213.1,
+        "ma20": 217.9,
+        "rsi": 50.0,
+        "macd": -2.95,
+        "price_above_ma20": false,
+        "current_price": 206.0,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 36,
+        "recommendation": "避開",
+        "reason": "跌破20MA，5日跌7.6%，高波動且法人未連買",
+        "stock_code": "2317",
+        "stock_name": "鴻海",
+        "industry": "電子",
+        "close_price": 206.0,
+        "change_5d": -7.62,
+        "volatility": 62.79,
+        "rsi": 50.0
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 206.0
+    },
+    {
+      "id": "20261212-2382",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2382",
+      "stock_name": "廣達",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2382",
+        "name": "廣達",
+        "industry": "電子",
+        "regime": "震盪",
+        "revenue_yoy": 4.81,
+        "gross_margin": 5.12,
+        "net_margin": 2.81,
+        "eps": 24.51,
+        "inst_buy_days": 2,
+        "margin_change": -167,
+        "change_5d": -3.15,
+        "volatility": 60.54,
+        "ma5": 265.3,
+        "ma20": 268.4,
+        "rsi": 52.07,
+        "macd": -1.78,
+        "price_above_ma20": false,
+        "current_price": 261.5,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 43,
+        "recommendation": "觀望",
+        "reason": "股價跌破MA20且波動過高，短線偏弱觀望",
+        "stock_code": "2382",
+        "stock_name": "廣達",
+        "industry": "電子",
+        "close_price": 261.5,
+        "change_5d": -3.15,
+        "volatility": 60.54,
+        "rsi": 52.07
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 261.5
+    },
+    {
+      "id": "20261212-3711",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "3711",
+      "stock_name": "日月光投控",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "3711",
+        "name": "日月光投控",
+        "industry": "半導體",
+        "regime": "震盪",
+        "revenue_yoy": 7.24,
+        "gross_margin": 20.8,
+        "net_margin": 10.03,
+        "eps": 17.42,
+        "inst_buy_days": 3,
+        "margin_change": -297,
+        "change_5d": -15.37,
+        "volatility": 96.42,
+        "ma5": 526.6,
+        "ma20": 530.1,
+        "rsi": 51.25,
+        "macd": -0.71,
+        "price_above_ma20": false,
+        "current_price": 490.0,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 44,
+        "recommendation": "觀望",
+        "reason": "跌破MA20波動極高，法人連買撐盤，保守觀望",
+        "stock_code": "3711",
+        "stock_name": "日月光投控",
+        "industry": "半導體",
+        "close_price": 490.0,
+        "change_5d": -15.37,
+        "volatility": 96.42,
+        "rsi": 51.25
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 490.0
+    },
+    {
+      "id": "20261212-3017",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "3017",
+      "stock_name": "奇鋐",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "3017",
+        "name": "奇鋐",
+        "industry": "電子",
+        "regime": "震盪",
+        "revenue_yoy": 9.18,
+        "gross_margin": 30.83,
+        "net_margin": 18.92,
+        "eps": 90.46,
+        "inst_buy_days": 0,
+        "margin_change": -30,
+        "change_5d": -19.96,
+        "volatility": 120.0,
+        "ma5": 2510.0,
+        "ma20": 2644.25,
+        "rsi": 48.02,
+        "macd": -13.54,
+        "price_above_ma20": false,
+        "current_price": 2285.0,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 31,
+        "recommendation": "避開",
+        "reason": "跌破MA20五日重挫20%波動極高法人未買",
+        "stock_code": "3017",
+        "stock_name": "奇鋐",
+        "industry": "電子",
+        "close_price": 2285.0,
+        "change_5d": -19.96,
+        "volatility": 120.0,
+        "rsi": 48.02
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 2285.0
+    },
+    {
+      "id": "20261212-1504",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "1504",
+      "stock_name": "東元",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "1504",
+        "name": "東元",
+        "industry": "重電",
+        "regime": "震盪",
+        "revenue_yoy": 3.89,
+        "gross_margin": 23.74,
+        "net_margin": 11.07,
+        "eps": 2.83,
+        "inst_buy_days": 0,
+        "margin_change": -415,
+        "change_5d": -6.03,
+        "volatility": 75.04,
+        "ma5": 57.72,
+        "ma20": 58.11,
+        "rsi": 54.04,
+        "macd": -0.3,
+        "price_above_ma20": false,
+        "current_price": 56.1,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 42,
+        "recommendation": "避開",
+        "reason": "價跌破月線、法人未連買、波動率高、震盪市缺乏動能",
+        "stock_code": "1504",
+        "stock_name": "東元",
+        "industry": "重電",
+        "close_price": 56.1,
+        "change_5d": -6.03,
+        "volatility": 75.04,
+        "rsi": 54.04
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 56.1
+    },
+    {
+      "id": "20261212-1519",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "1519",
+      "stock_name": "華城",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "1519",
+        "name": "華城",
+        "industry": "重電",
+        "regime": "震盪",
+        "revenue_yoy": 39.52,
+        "gross_margin": 43.46,
+        "net_margin": 21.5,
+        "eps": 15.31,
+        "inst_buy_days": 0,
+        "margin_change": -28,
+        "change_5d": -12.18,
+        "volatility": 94.03,
+        "ma5": 498.2,
+        "ma20": 490.95,
+        "rsi": 58.31,
+        "macd": 12.74,
+        "price_above_ma20": false,
+        "current_price": 483.0,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 44,
+        "recommendation": "觀望",
+        "reason": "基本面強但跌破MA20、波動過高無法人買超",
+        "stock_code": "1519",
+        "stock_name": "華城",
+        "industry": "重電",
+        "close_price": 483.0,
+        "change_5d": -12.18,
+        "volatility": 94.03,
+        "rsi": 58.31
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 483.0
+    },
+    {
+      "id": "20261212-2303",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2303",
+      "stock_name": "聯電",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2303",
+        "name": "聯電",
+        "industry": "半導體",
+        "regime": "震盪",
+        "revenue_yoy": -0.98,
+        "gross_margin": 31.71,
+        "net_margin": 31.87,
+        "eps": 6.77,
+        "inst_buy_days": 0,
+        "margin_change": -2186,
+        "change_5d": -8.85,
+        "volatility": 86.46,
+        "ma5": 86.8,
+        "ma20": 89.89,
+        "rsi": 45.13,
+        "macd": -1.91,
+        "price_above_ma20": false,
+        "current_price": 83.4,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 38,
+        "recommendation": "避開",
+        "reason": "跌破MA20、波動86%過高且法人零連買，震盪市避開",
+        "stock_code": "2303",
+        "stock_name": "聯電",
+        "industry": "半導體",
+        "close_price": 83.4,
+        "change_5d": -8.85,
+        "volatility": 86.46,
+        "rsi": 45.13
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 83.4
+    },
+    {
+      "id": "20261212-2882",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2882",
+      "stock_name": "國泰金",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2882",
+        "name": "國泰金",
+        "industry": "金融",
+        "regime": "震盪",
+        "revenue_yoy": 12.38,
+        "gross_margin": null,
+        "net_margin": null,
+        "eps": 8.52,
+        "inst_buy_days": 0,
+        "margin_change": -23,
+        "change_5d": -3.62,
+        "volatility": 59.31,
+        "ma5": 94.3,
+        "ma20": 100.85,
+        "rsi": 47.67,
+        "macd": -3.62,
+        "price_above_ma20": false,
+        "current_price": 93.1,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 38,
+        "recommendation": "避開",
+        "reason": "股價跌破MA20，法人無連買，波動過高，震盪市保守",
+        "stock_code": "2882",
+        "stock_name": "國泰金",
+        "industry": "金融",
+        "close_price": 93.1,
+        "change_5d": -3.62,
+        "volatility": 59.31,
+        "rsi": 47.67
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 93.1
+    },
+    {
+      "id": "20261212-2412",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2412",
+      "stock_name": "中華電",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2412",
+        "name": "中華電",
+        "industry": "電信",
+        "regime": "震盪",
+        "revenue_yoy": -1.7,
+        "gross_margin": 36.82,
+        "net_margin": 17.53,
+        "eps": 5.45,
+        "inst_buy_days": 0,
+        "margin_change": -11,
+        "change_5d": 4.66,
+        "volatility": 20.42,
+        "ma5": 167.0,
+        "ma20": 164.47,
+        "rsi": 58.33,
+        "macd": 0.99,
+        "price_above_ma20": true,
+        "current_price": 168.5,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 54,
+        "recommendation": "觀望",
+        "reason": "站上MA20但法人未連買，震盪市保守觀望",
+        "stock_code": "2412",
+        "stock_name": "中華電",
+        "industry": "電信",
+        "close_price": 168.5,
+        "change_5d": 4.66,
+        "volatility": 20.42,
+        "rsi": 58.33
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 168.5
+    },
+    {
+      "id": "20261212-2002",
+      "timestamp": "2026-12-12T16:19:04.859133+08:00",
+      "stock_code": "2002",
+      "stock_name": "中鋼",
+      "prompt_version": 9,
+      "model": "@preset/coding-free",
+      "regime": "震盪",
+      "input": {
+        "code": "2002",
+        "name": "中鋼",
+        "industry": "傳產",
+        "regime": "震盪",
+        "revenue_yoy": 0.07,
+        "gross_margin": 5.53,
+        "net_margin": 1.01,
+        "eps": 0.04,
+        "inst_buy_days": 0,
+        "margin_change": 350,
+        "change_5d": -1.72,
+        "volatility": 41.12,
+        "ma5": 17.42,
+        "ma20": 17.52,
+        "rsi": 52.34,
+        "macd": -0.13,
+        "price_above_ma20": false,
+        "current_price": 17.1,
+        "data_source": "finmind"
+      },
+      "prediction": {
+        "ev_score": 32,
+        "recommendation": "避開",
+        "reason": "跌破MA20、法人零買超、基本面弱且高波動",
+        "stock_code": "2002",
+        "stock_name": "中鋼",
+        "industry": "傳產",
+        "close_price": 17.1,
+        "change_5d": -1.72,
+        "volatility": 41.12,
+        "rsi": 52.34
+      },
+      "actual_result": null,
+      "accuracy": null,
+      "entry_price": 17.1
     }
   ],
   "metadata": {
     "created_at": "2024-01-01T00:00:00+08:00",
-    "total_records": 570,
+    "total_records": 584,
     "description": "儲存所有分析預測結果與準確性追蹤",
     "skipped_stocks": []
   }

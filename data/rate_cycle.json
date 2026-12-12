@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-10-17T01:48:58.796907+08:00",
+  "updated_at": "2026-12-12T16:23:51.118060+08:00",
   "rate_cycle": {
-    "phase": "Phase 4: 通膨反撲 / 流動性風險",
-    "action": "🔴 減碼避險 / 暫停扣款",
+    "phase": "Phase 1: 利率頂部區",
+    "action": "🟡 開始定期定額 (12-18 次)",
     "reasons": [
-      "10Y 殖利率回升至 5.1%，通膨壓力重現"
+      "10Y 殖利率 4.88% 自高點回落，市場提前定價降息",
+      "此時進場可鎖定高殖利率，並享受未來降息資本利得"
     ]
   },
   "target_etf": {
@@ -16,18 +17,18 @@
   },
   "macro_data": {
     "TLT": {
-      "price": 79.93,
-      "ma200": 83.4,
+      "price": 81.78,
+      "ma200": 81.95,
       "above_ma200": false,
-      "bias_ma200_pct": -4.17
+      "bias_ma200_pct": -0.2
     },
     "TNX_10Y": {
-      "current": 5.1,
-      "avg_3m": 4.9,
-      "trend": "up"
+      "current": 4.88,
+      "avg_3m": 5.06,
+      "trend": "down"
     },
     "VIX": {
-      "current": 19.06
+      "current": 23.25
     }
   }
 }

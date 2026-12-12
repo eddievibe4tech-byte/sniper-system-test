@@ -1,12 +1,18 @@
 {
-  "updated_at": "2026-10-18T10:40:38.231268+08:00",
+  "updated_at": "2026-12-12T16:23:53.490201+08:00",
   "peak_capital": 1000000.0,
   "current_capital": 1000000.0,
   "consecutive_losses": 0,
   "locked_until": null,
-  "below_ma200_days": 0,
-  "market_state": "BULL",
+  "below_ma200_days": 5,
+  "market_state": "BEAR",
   "portfolio_state": "NORMAL",
-  "last_market_date": "2026-10-18",
-  "tp_taken_symbols": {}
+  "last_market_date": "2026-12-12",
+  "tp_taken_symbols": {},
+  "macro_state": "BEAR_DEFENSE",
+  "days_in_current_state": 1,
+  "breadth_pct": 0.5,
+  "macro_max_exposure": 0.0,
+  "pending_state": "",
+  "pending_days": 0
 }
