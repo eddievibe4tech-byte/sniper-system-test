@@ -1,0 +1,45 @@
+name: Update Market Regime JSON
+
+on:
+  schedule:
+    # 每週六台灣時間 09:00（UTC 01:00）自動執行
+    - cron: '0 1 * * 6'
+  workflow_dispatch: # 支援手動一鍵觸發
+
+permissions:
+  contents: write
+
+jobs:
+  update-market-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install yfinance pandas numpy
+
+      - name: Generate market_regime.json
+        env:
+          MARKET_REGIME_OUTPUT: data/market_regime.json
+        run: python scripts/generate_market_regime.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/market_regime.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update market_regime.json ($(date -u +'%Y-%m-%d'))"
+            git pull --rebase origin main || true
+            git push
+          fi

@@ -1,0 +1,51 @@
+name: Sync Muse Intel via OpenRouter
+
+on:
+  repository_dispatch:
+    types: [muse-intel-sync]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '僅測試腳本而不強制推播（true/false）'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-intel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Process Muse intel with OpenRouter free fallback
+        env:
+          # 使用 env 傳遞 JSON，避免 shell injection 風險
+          CLIENT_PAYLOAD: ${{ toJSON(github.event.client_payload) }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          # 可選：於 Repo Variables 自訂備援模型順序（逗號分隔）
+          OPENROUTER_MODELS: ${{ vars.OPENROUTER_MODELS }}
+          INTEL_OUTPUT_JSON: data/muse_intel.json
+          MARKET_REGIME_JSON: data/market_regime.json
+        run: python scripts/process_muse_intel.py
+
+      - name: Commit and push updated intel JSON
+        if: ${{ inputs.dry_run != 'true' }}
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/muse_intel.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(intel): sync muse intel ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin main || true
+            git push
+          fi
