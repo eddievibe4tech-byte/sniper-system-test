@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12 15:15:54 UTC+8",
+  "updated_at": "2026-12-12 16:13:09 UTC+8",
   "new_items_added": 0,
-  "ai_status": "fallback_to_raw (qwen/qwen3-next-80b-a3b-instruct:free: HTTP 404)",
+  "ai_status": "fallback_to_raw (@preset/coding-free: Unterminated string starting at: line 1 column 14 (char 13))",
   "latest_ai_digest": null,
   "items": [
     {
