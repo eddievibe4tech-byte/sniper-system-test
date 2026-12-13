@@ -4,12 +4,12 @@
       "coin_id": "litecoin",
       "symbol": "LTC",
       "name": "Litecoin",
-      "price": 39.51,
-      "market_cap": 3079153275,
-      "change_24h": 5.52,
-      "change_7d": 22.61,
-      "rsi": 46.67,
-      "ma20": 39.52,
+      "price": 39.73,
+      "market_cap": 3096250302,
+      "change_24h": 1.2,
+      "change_7d": 17.48,
+      "rsi": 47.16,
+      "ma20": 39.45,
       "price_above_ma20": true,
       "fear_greed": 7,
       "scenario": "中性",
@@ -20,16 +20,16 @@
       "stop_loss": "不適用",
       "take_profit": "不適用",
       "holding_period": "不適用",
-      "screened_at": "2026-12-12 15:25"
+      "screened_at": "2026-12-13 14:14"
     }
   ],
   "fear_greed_index": {
     "value": 7,
     "classification": "Extreme Fear",
-    "timestamp": 1797033600
+    "timestamp": 1797120000
   },
   "market_scenario": null,
-  "updated_at": "2026-12-12T15:25:48.629614",
+  "updated_at": "2026-12-13T14:15:11.344796",
   "rules_applied": {
     "fear_greed_max": 75,
     "min_market_cap": 1000000000,
