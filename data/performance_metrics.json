@@ -1,12 +1,12 @@
 {
-  "total_predictions": 584,
+  "total_predictions": 598,
   "verified_count": 518,
   "correct_count": 282,
   "incorrect_count": 236,
-  "pending_count": 30,
+  "pending_count": 44,
   "accuracy_rate": 54.4,
-  "current_version": 9,
-  "last_updated": "2026-12-12T16:23:46.812340+08:00",
+  "current_version": 10,
+  "last_updated": "2026-12-15T19:14:59.652649+08:00",
   "version_stats": [
     {
       "version": 1,
@@ -21,6 +21,13 @@
       "verified": 0,
       "correct": 0,
       "accuracy": null
+    },
+    {
+      "version": 10,
+      "predictions": 14,
+      "verified": 0,
+      "correct": 0,
+      "accuracy": null
     }
   ],
   "model_stats": {
@@ -31,7 +38,7 @@
       "accuracy": null
     },
     "groq": {
-      "predictions": 584,
+      "predictions": 598,
       "verified": 518,
       "correct": 282,
       "accuracy": 54.4

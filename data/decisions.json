@@ -1,37 +1,35 @@
 {
-  "updated_at": "2026-12-12T16:23:53.070120+08:00",
+  "updated_at": "2026-12-15T19:15:06.443452+08:00",
   "environment": {
     "market_state": "BEAR",
     "market_state_label": "熊市 (禁止開多)",
     "portfolio_state": "NORMAL",
     "portfolio_state_label": "正常運行",
-    "below_ma200_days": 5,
+    "below_ma200_days": 8,
     "locked_until": null,
     "macro_state": "BEAR_DEFENSE",
     "macro_max_exposure": 0.0,
-    "breadth_pct": 0.5,
-    "days_in_current_state": 1,
+    "breadth_pct": 0.0,
+    "days_in_current_state": 2,
     "pending_state": "",
     "pending_days": 0,
     "macro_reasons": [],
     "peak_capital": 1000000.0,
     "drawdown_pct": 0.0,
-    "reasons": [
-      "大盤跌破年線 5 天，確認熊市"
-    ]
+    "reasons": []
   },
   "market_snapshot": {
-    "index": 86.15,
-    "ma60": 103.1508332570394,
-    "ma200": 97.46,
+    "index": 87.05,
+    "ma60": 102.11999994913737,
+    "ma200": 97.51,
     "ma60_source": "yfinance_60d",
-    "bias_pct": -11.61,
+    "bias_pct": -10.73,
     "anchor_symbol": "0050",
-    "trading_days_below": 5
+    "trading_days_below": 8
   },
   "decisions": [
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2330",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -46,22 +44,56 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 2010.0,
+      "current_price": 2000.0,
       "trading_plan": {
-        "entry_type": "none",
-        "entry_zone": null,
-        "stop_loss": null,
-        "take_profit_1": null,
-        "take_profit_2": null,
-        "risk_reward": null,
-        "action_now": "不進場",
-        "status": "🔴 無交易計畫",
-        "exit_strategy": null
+        "entry_type": "reclaim",
+        "entry_zone": [
+          2150.75,
+          2193.76
+        ],
+        "stop_loss": 1911.59,
+        "take_profit_1": 2389.48,
+        "take_profit_2": 2606.71,
+        "risk_reward": 0.83,
+        "action_now": "等站回 MA20",
+        "status": "⏳ 等站回 MA20",
+        "stop_pct": 12.0,
+        "exit_strategy": {
+          "initial_stop": 1911.59,
+          "stage_1": {
+            "target": 2389.48,
+            "action": "賣 1/3，停損上移至成本價",
+            "trigger": "漲幅達 +10%（2389.48）"
+          },
+          "stage_2": {
+            "target": 2606.71,
+            "action": "再賣 1/3，停損上移至 +10%",
+            "trigger": "漲幅達 +20%（2606.71）"
+          },
+          "stage_3": {
+            "action": "剩餘 1/3 設 MA20 移動停利",
+            "trigger": "跌破 MA20 全數出場",
+            "moving_stop": 2150.75
+          },
+          "time_stop": {
+            "days": 20,
+            "action": "持有 20 天未達 +10% 則出場",
+            "reason": "避免機會成本"
+          },
+          "technical_exit": {
+            "rsi_overbought": 75,
+            "action": "RSI > 75 或跌破 MA50 出場",
+            "reason": "技術面轉弱",
+            "rsi_current": 36.8,
+            "ma50": null,
+            "ma50_available": false
+          }
+        }
       },
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2308",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -76,7 +108,7 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 955.0,
+      "current_price": 919.0,
       "trading_plan": {
         "entry_type": "none",
         "entry_zone": null,
@@ -91,7 +123,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2454",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -106,36 +138,36 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 3485.0,
+      "current_price": 3355.0,
       "trading_plan": {
         "entry_type": "reclaim",
         "entry_zone": [
-          3786.0,
-          3861.72
+          3744.5,
+          3819.39
         ],
-        "stop_loss": 3365.0,
-        "take_profit_1": 4206.25,
-        "take_profit_2": 4588.63,
+        "stop_loss": 3328.11,
+        "take_profit_1": 4160.14,
+        "take_profit_2": 4538.33,
         "risk_reward": 0.83,
         "action_now": "等站回 MA20",
         "status": "⏳ 等站回 MA20",
         "stop_pct": 12.0,
         "exit_strategy": {
-          "initial_stop": 3365.0,
+          "initial_stop": 3328.11,
           "stage_1": {
-            "target": 4206.25,
+            "target": 4160.14,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（4206.25）"
+            "trigger": "漲幅達 +10%（4160.14）"
           },
           "stage_2": {
-            "target": 4588.63,
+            "target": 4538.33,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（4588.63）"
+            "trigger": "漲幅達 +20%（4538.33）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 3786.0
+            "moving_stop": 3744.5
           },
           "time_stop": {
             "days": 20,
@@ -146,7 +178,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 46.2,
+            "rsi_current": 42.7,
             "ma50": null,
             "ma50_available": false
           }
@@ -155,7 +187,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2881",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -170,22 +202,56 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 118.5,
+      "current_price": 117.5,
       "trading_plan": {
-        "entry_type": "none",
-        "entry_zone": null,
-        "stop_loss": null,
-        "take_profit_1": null,
-        "take_profit_2": null,
-        "risk_reward": null,
-        "action_now": "不進場",
-        "status": "🔴 無交易計畫",
-        "exit_strategy": null
+        "entry_type": "reclaim",
+        "entry_zone": [
+          132.9,
+          135.56
+        ],
+        "stop_loss": 118.12,
+        "take_profit_1": 147.65,
+        "take_profit_2": 161.07,
+        "risk_reward": 0.83,
+        "action_now": "等站回 MA20",
+        "status": "⏳ 等站回 MA20",
+        "stop_pct": 12.0,
+        "exit_strategy": {
+          "initial_stop": 118.12,
+          "stage_1": {
+            "target": 147.65,
+            "action": "賣 1/3，停損上移至成本價",
+            "trigger": "漲幅達 +10%（147.65）"
+          },
+          "stage_2": {
+            "target": 161.07,
+            "action": "再賣 1/3，停損上移至 +10%",
+            "trigger": "漲幅達 +20%（161.07）"
+          },
+          "stage_3": {
+            "action": "剩餘 1/3 設 MA20 移動停利",
+            "trigger": "跌破 MA20 全數出場",
+            "moving_stop": 132.9
+          },
+          "time_stop": {
+            "days": 20,
+            "action": "持有 20 天未達 +10% 則出場",
+            "reason": "避免機會成本"
+          },
+          "technical_exit": {
+            "rsi_overbought": 75,
+            "action": "RSI > 75 或跌破 MA50 出場",
+            "reason": "技術面轉弱",
+            "rsi_current": 29.2,
+            "ma50": null,
+            "ma50_available": false
+          }
+        }
       },
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2317",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -202,20 +268,54 @@
       ],
       "current_price": 206.0,
       "trading_plan": {
-        "entry_type": "none",
-        "entry_zone": null,
-        "stop_loss": null,
-        "take_profit_1": null,
-        "take_profit_2": null,
-        "risk_reward": null,
-        "action_now": "不進場",
-        "status": "🔴 無交易計畫",
-        "exit_strategy": null
+        "entry_type": "reclaim",
+        "entry_zone": [
+          216.78,
+          221.12
+        ],
+        "stop_loss": 192.67,
+        "take_profit_1": 240.84,
+        "take_profit_2": 262.74,
+        "risk_reward": 0.83,
+        "action_now": "等站回 MA20",
+        "status": "⏳ 等站回 MA20",
+        "stop_pct": 12.0,
+        "exit_strategy": {
+          "initial_stop": 192.67,
+          "stage_1": {
+            "target": 240.84,
+            "action": "賣 1/3，停損上移至成本價",
+            "trigger": "漲幅達 +10%（240.84）"
+          },
+          "stage_2": {
+            "target": 262.74,
+            "action": "再賣 1/3，停損上移至 +10%",
+            "trigger": "漲幅達 +20%（262.74）"
+          },
+          "stage_3": {
+            "action": "剩餘 1/3 設 MA20 移動停利",
+            "trigger": "跌破 MA20 全數出場",
+            "moving_stop": 216.78
+          },
+          "time_stop": {
+            "days": 20,
+            "action": "持有 20 天未達 +10% 則出場",
+            "reason": "避免機會成本"
+          },
+          "technical_exit": {
+            "rsi_overbought": 75,
+            "action": "RSI > 75 或跌破 MA50 出場",
+            "reason": "技術面轉弱",
+            "rsi_current": 49.6,
+            "ma50": null,
+            "ma50_available": false
+          }
+        }
       },
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2382",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -230,36 +330,36 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 261.5,
+      "current_price": 258.5,
       "trading_plan": {
         "entry_type": "reclaim",
         "entry_zone": [
-          268.4,
-          273.77
+          268.23,
+          273.59
         ],
-        "stop_loss": 238.55,
-        "take_profit_1": 298.19,
-        "take_profit_2": 325.3,
+        "stop_loss": 238.4,
+        "take_profit_1": 298.0,
+        "take_profit_2": 325.09,
         "risk_reward": 0.83,
         "action_now": "等站回 MA20",
         "status": "⏳ 等站回 MA20",
         "stop_pct": 12.0,
         "exit_strategy": {
-          "initial_stop": 238.55,
+          "initial_stop": 238.4,
           "stage_1": {
-            "target": 298.19,
+            "target": 298.0,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（298.19）"
+            "trigger": "漲幅達 +10%（298.0）"
           },
           "stage_2": {
-            "target": 325.3,
+            "target": 325.09,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（325.3）"
+            "trigger": "漲幅達 +20%（325.09）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 268.4
+            "moving_stop": 268.23
           },
           "time_stop": {
             "days": 20,
@@ -270,7 +370,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 52.1,
+            "rsi_current": 48.2,
             "ma50": null,
             "ma50_available": false
           }
@@ -279,7 +379,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "3711",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -294,56 +394,22 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 490.0,
+      "current_price": 482.5,
       "trading_plan": {
-        "entry_type": "reclaim",
-        "entry_zone": [
-          530.1,
-          540.7
-        ],
-        "stop_loss": 471.15,
-        "take_profit_1": 588.94,
-        "take_profit_2": 642.48,
-        "risk_reward": 0.83,
-        "action_now": "等站回 MA20",
-        "status": "⏳ 等站回 MA20",
-        "stop_pct": 12.0,
-        "exit_strategy": {
-          "initial_stop": 471.15,
-          "stage_1": {
-            "target": 588.94,
-            "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（588.94）"
-          },
-          "stage_2": {
-            "target": 642.48,
-            "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（642.48）"
-          },
-          "stage_3": {
-            "action": "剩餘 1/3 設 MA20 移動停利",
-            "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 530.1
-          },
-          "time_stop": {
-            "days": 20,
-            "action": "持有 20 天未達 +10% 則出場",
-            "reason": "避免機會成本"
-          },
-          "technical_exit": {
-            "rsi_overbought": 75,
-            "action": "RSI > 75 或跌破 MA50 出場",
-            "reason": "技術面轉弱",
-            "rsi_current": 51.2,
-            "ma50": null,
-            "ma50_available": false
-          }
-        }
+        "entry_type": "none",
+        "entry_zone": null,
+        "stop_loss": null,
+        "take_profit_1": null,
+        "take_profit_2": null,
+        "risk_reward": null,
+        "action_now": "不進場",
+        "status": "🔴 無交易計畫",
+        "exit_strategy": null
       },
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "3017",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -358,7 +424,7 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 2285.0,
+      "current_price": 2205.0,
       "trading_plan": {
         "entry_type": "none",
         "entry_zone": null,
@@ -373,7 +439,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "1504",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -388,7 +454,7 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 56.1,
+      "current_price": 53.5,
       "trading_plan": {
         "entry_type": "none",
         "entry_zone": null,
@@ -403,7 +469,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "1519",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -422,32 +488,32 @@
       "trading_plan": {
         "entry_type": "reclaim",
         "entry_zone": [
-          490.95,
-          500.77
+          491.82,
+          501.66
         ],
-        "stop_loss": 436.36,
-        "take_profit_1": 545.45,
-        "take_profit_2": 595.03,
+        "stop_loss": 437.13,
+        "take_profit_1": 546.41,
+        "take_profit_2": 596.09,
         "risk_reward": 0.83,
         "action_now": "等站回 MA20",
         "status": "⏳ 等站回 MA20",
         "stop_pct": 12.0,
         "exit_strategy": {
-          "initial_stop": 436.36,
+          "initial_stop": 437.13,
           "stage_1": {
-            "target": 545.45,
+            "target": 546.41,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（545.45）"
+            "trigger": "漲幅達 +10%（546.41）"
           },
           "stage_2": {
-            "target": 595.03,
+            "target": 596.09,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（595.03）"
+            "trigger": "漲幅達 +20%（596.09）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 490.95
+            "moving_stop": 491.82
           },
           "time_stop": {
             "days": 20,
@@ -458,7 +524,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 58.3,
+            "rsi_current": 59.0,
             "ma50": null,
             "ma50_available": false
           }
@@ -467,7 +533,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2303",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -482,7 +548,7 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 83.4,
+      "current_price": 79.7,
       "trading_plan": {
         "entry_type": "none",
         "entry_zone": null,
@@ -497,7 +563,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2882",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -512,22 +578,56 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 93.1,
+      "current_price": 90.6,
       "trading_plan": {
-        "entry_type": "none",
-        "entry_zone": null,
-        "stop_loss": null,
-        "take_profit_1": null,
-        "take_profit_2": null,
-        "risk_reward": null,
-        "action_now": "不進場",
-        "status": "🔴 無交易計畫",
-        "exit_strategy": null
+        "entry_type": "reclaim",
+        "entry_zone": [
+          99.0,
+          100.98
+        ],
+        "stop_loss": 87.99,
+        "take_profit_1": 109.99,
+        "take_profit_2": 119.99,
+        "risk_reward": 0.83,
+        "action_now": "等站回 MA20",
+        "status": "⏳ 等站回 MA20",
+        "stop_pct": 12.0,
+        "exit_strategy": {
+          "initial_stop": 87.99,
+          "stage_1": {
+            "target": 109.99,
+            "action": "賣 1/3，停損上移至成本價",
+            "trigger": "漲幅達 +10%（109.99）"
+          },
+          "stage_2": {
+            "target": 119.99,
+            "action": "再賣 1/3，停損上移至 +10%",
+            "trigger": "漲幅達 +20%（119.99）"
+          },
+          "stage_3": {
+            "action": "剩餘 1/3 設 MA20 移動停利",
+            "trigger": "跌破 MA20 全數出場",
+            "moving_stop": 99.0
+          },
+          "time_stop": {
+            "days": 20,
+            "action": "持有 20 天未達 +10% 則出場",
+            "reason": "避免機會成本"
+          },
+          "technical_exit": {
+            "rsi_overbought": 75,
+            "action": "RSI > 75 或跌破 MA50 出場",
+            "reason": "技術面轉弱",
+            "rsi_current": 33.8,
+            "ma50": null,
+            "ma50_available": false
+          }
+        }
       },
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2412",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -542,36 +642,36 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 168.5,
+      "current_price": 172.5,
       "trading_plan": {
-        "entry_type": "now",
+        "entry_type": "pullback",
         "entry_zone": [
-          166.81,
-          170.19
+          165.15,
+          168.45
         ],
-        "stop_loss": 158.39,
-        "take_profit_1": 185.35,
-        "take_profit_2": 202.2,
+        "stop_loss": 156.79,
+        "take_profit_1": 183.48,
+        "take_profit_2": 200.16,
         "risk_reward": 1.67,
-        "action_now": "現在可進場",
-        "status": "🟢 現在可進場",
+        "action_now": "等回踩，不追價",
+        "status": "⏳ 等回踩 MA20",
         "stop_pct": 6.0,
         "exit_strategy": {
-          "initial_stop": 158.39,
+          "initial_stop": 156.79,
           "stage_1": {
-            "target": 185.35,
+            "target": 183.48,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（185.35）"
+            "trigger": "漲幅達 +10%（183.48）"
           },
           "stage_2": {
-            "target": 202.2,
+            "target": 200.16,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（202.2）"
+            "trigger": "漲幅達 +20%（200.16）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 164.47
+            "moving_stop": 165.15
           },
           "time_stop": {
             "days": 20,
@@ -582,7 +682,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 58.3,
+            "rsi_current": 66.7,
             "ma50": null,
             "ma50_available": false
           }
@@ -591,7 +691,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2026-12-12T16:23:53.070120+08:00",
+      "timestamp": "2026-12-15T19:15:06.443452+08:00",
       "symbol": "2002",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -606,7 +706,7 @@
       "reasons_process": [
         "大盤非牛市，禁止開倉"
       ],
-      "current_price": 17.1,
+      "current_price": 16.95,
       "trading_plan": {
         "entry_type": "none",
         "entry_zone": null,
@@ -648,7 +748,7 @@
     "scenario": "tsunami_freeze",
     "priority": 5,
     "title": "🚨 總經海嘯預警・全面停止買入",
-    "message": "大盤今日指標 -11.61% 或處於熊市/熔斷，系統性風險過高。\n1. 今日全面取消所有買入掛單。\n2. 剩餘未進場資金轉入活存泊車，靜待止穩。",
+    "message": "大盤今日指標 -10.73% 或處於熊市/熔斷，系統性風險過高。\n1. 今日全面取消所有買入掛單。\n2. 剩餘未進場資金轉入活存泊車，靜待止穩。",
     "is_blocked": true
   }
 }
