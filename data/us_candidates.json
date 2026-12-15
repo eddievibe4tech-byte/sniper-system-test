@@ -1,16 +1,16 @@
 {
   "candidates": [],
-  "vix": 23.25,
+  "vix": 25.17,
   "vix_source": "yfinance",
   "market_scenario": {
     "scenario": "中性",
-    "vix": 23.25,
+    "vix": 25.17,
     "vix_source": "yfinance",
-    "spy_rsi": 36.8,
+    "spy_rsi": 33.23,
     "note": "市場層級象限（VIX + SPY RSI）"
   },
   "error": null,
-  "updated_at": "2026-12-12T11:34:05.366494",
+  "updated_at": "2026-12-15T15:49:09.586243",
   "rules_applied": {
     "vix_panic": 30.0,
     "vix_calm": 20.0,
