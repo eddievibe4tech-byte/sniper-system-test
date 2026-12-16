@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-15T19:15:06.000137+08:00",
+  "updated_at": "2026-12-17T06:11:17.429678+08:00",
   "strategy_note": "二八分批法：25% 底倉參與，75% 留作特價狩獵金",
   "targets": [
-    {
-      "symbol": "JPM",
-      "name": "摩根大通",
-      "currency": "USD",
-      "current_price": 294.09,
-      "anchor_price": 302.9,
-      "change_pct": -2.91,
-      "status": "🟡 已達小特價",
-      "action": "動用 20-30% 資金分批買入",
-      "small_zone": [
-        292.34,
-        295.28
-      ],
-      "big_zone": [
-        278.88,
-        284.52
-      ],
-      "first_batch_budget": 2500.0,
-      "hunt_reserve_budget": 7500.0
-    },
     {
       "symbol": "0050",
       "name": "元大台灣50",
@@ -63,41 +43,61 @@
       "hunt_reserve_budget": 7500.0
     },
     {
-      "symbol": "VOO",
-      "name": "S&P 500 ETF",
+      "symbol": "EOG",
+      "name": "能源探勘",
       "currency": "USD",
-      "current_price": 641.02,
-      "anchor_price": 648.43,
-      "change_pct": -1.14,
-      "status": "⚠️ 接近特價",
-      "action": "準備資金，預先掛限價單",
+      "current_price": 134.25,
+      "anchor_price": 135.63,
+      "change_pct": -1.02,
+      "status": "⏳ 尚未特價",
+      "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        632.28,
-        638.64
+        130.9,
+        132.22
       ],
       "big_zone": [
-        609.85,
-        622.17
+        123.53,
+        126.03
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
     },
     {
-      "symbol": "EOG",
-      "name": "能源探勘",
+      "symbol": "JPM",
+      "name": "摩根大通",
       "currency": "USD",
-      "current_price": 138.49,
-      "anchor_price": 140.0,
-      "change_pct": -1.08,
+      "current_price": 292.01,
+      "anchor_price": 290.41,
+      "change_pct": 0.55,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        135.12,
-        136.48
+        280.29,
+        283.11
       ],
       "big_zone": [
-        127.51,
-        130.09
+        267.38,
+        272.78
+      ],
+      "first_batch_budget": 2500.0,
+      "hunt_reserve_budget": 7500.0
+    },
+    {
+      "symbol": "VOO",
+      "name": "S&P 500 ETF",
+      "currency": "USD",
+      "current_price": 639.83,
+      "anchor_price": 633.02,
+      "change_pct": 1.08,
+      "status": "⏳ 尚未特價",
+      "action": "繼續定期定額或維持觀望",
+      "small_zone": [
+        617.26,
+        623.46
+      ],
+      "big_zone": [
+        595.36,
+        607.38
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0

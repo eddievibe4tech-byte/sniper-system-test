@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-16T09:39:19.463555",
+  "updated_at": "2026-12-16T22:11:14.324413",
   "capital": 5000,
   "tw_regime": "震盪",
   "vix": 24.23,
-  "fng": 5,
+  "fng": 6,
   "plan": [
     {
       "prio": 1,
       "market": "🇹🇼 台股 ETF",
-      "label": "逢低佈局 0050 (元大台灣50)",
-      "detail": "核心 ETF 出現甜蜜點，年線乖離 -10.73%，RSI 37.98。",
+      "label": "逢低佈局 006208 (富邦台50 (低內扣))",
+      "detail": "核心 ETF 出現甜蜜點，年線乖離 -11.46%，RSI 38.45。",
       "alloc": 2500
     },
     {
       "prio": 0,
       "market": "加密",
-      "label": "黃金買點 BTC",
-      "detail": "FNG=5；再跌 15% 停損；RSI > 60 或 FNG > 60 時分批獲利",
+      "label": "黃金買點 LINK",
+      "detail": "FNG=6；再跌 15% 停損；RSI > 60 或 FNG > 60 時分批獲利",
       "alloc": 2500
     }
   ],
