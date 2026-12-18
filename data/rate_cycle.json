@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:53:07.821752+08:00",
+  "updated_at": "2026-12-19T02:45:27.991257+08:00",
   "rate_cycle": {
     "phase": "中性盤整",
     "action": "⏳ 維持定期定額 (紀律扣款)",
@@ -16,10 +16,10 @@
   },
   "macro_data": {
     "TLT": {
-      "price": 80.68,
-      "ma200": 81.85,
+      "price": 80.32,
+      "ma200": 81.82,
       "above_ma200": false,
-      "bias_ma200_pct": -1.42
+      "bias_ma200_pct": -1.83
     },
     "TNX_10Y": {
       "current": 4.98,
@@ -27,7 +27,7 @@
       "trend": "flat"
     },
     "VIX": {
-      "current": 20.46
+      "current": 18.09
     }
   }
 }
