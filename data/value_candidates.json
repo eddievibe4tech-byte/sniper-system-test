@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:26:36.593946+08:00",
+  "updated_at": "2026-12-21T12:53:24.634174+08:00",
   "etf_monitor": [
     {
       "price": 670.7,
@@ -54,11 +54,11 @@
       "type": "全球配置"
     },
     {
-      "price": 90.0,
-      "ma200": 97.67,
-      "ma50": 98.6,
-      "bias_ma200_pct": -7.85,
-      "rsi14": 44.94,
+      "price": 93.2,
+      "ma200": 97.75,
+      "ma50": 98.17,
+      "bias_ma200_pct": -4.65,
+      "rsi14": 50.36,
       "advice": "🟢 罕見甜蜜點！(跌破/回踩年線或超賣)",
       "strategy": "大筆加碼",
       "symbol": "0050",
@@ -67,11 +67,11 @@
       "type": "台股大盤"
     },
     {
-      "price": 202.55,
-      "ma200": 219.61,
-      "ma50": 221.94,
-      "bias_ma200_pct": -7.77,
-      "rsi14": 45.04,
+      "price": 209.8,
+      "ma200": 219.78,
+      "ma50": 220.96,
+      "bias_ma200_pct": -4.54,
+      "rsi14": 50.41,
       "advice": "🟢 罕見甜蜜點！(跌破/回踩年線或超賣)",
       "strategy": "大筆加碼",
       "symbol": "006208",
@@ -86,7 +86,7 @@
       "name": "EOG Resources, Inc.",
       "sector": "Energy",
       "price": 141.44,
-      "forward_pe": 8.31,
+      "forward_pe": 8.45,
       "peg": 0.37,
       "roe_pct": 25.83,
       "fcf_yield_pct": 7.58,
@@ -134,7 +134,7 @@
       "name": "Target Corporation",
       "sector": "Consumer Defensive",
       "price": 166.83,
-      "forward_pe": 17.08,
+      "forward_pe": 17.07,
       "peg": 8.35,
       "roe_pct": 29.02,
       "fcf_yield_pct": 3.23,
