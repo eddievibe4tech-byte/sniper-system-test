@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-22T06:02:33.913647+08:00",
+  "updated_at": "2026-12-23T04:19:26.132027+08:00",
   "strategy_note": "二八分批法：25% 底倉參與，75% 留作特價狩獵金",
   "targets": [
+    {
+      "symbol": "VOO",
+      "name": "S&P 500 ETF",
+      "currency": "USD",
+      "current_price": 668.42,
+      "anchor_price": 672.5,
+      "change_pct": -0.61,
+      "status": "⚠️ 接近特價",
+      "action": "準備資金，預先掛限價單",
+      "small_zone": [
+        655.75,
+        662.35
+      ],
+      "big_zone": [
+        632.49,
+        645.27
+      ],
+      "first_batch_budget": 2500.0,
+      "hunt_reserve_budget": 7500.0
+    },
     {
       "symbol": "0050",
       "name": "元大台灣50",
@@ -43,41 +63,21 @@
       "hunt_reserve_budget": 7500.0
     },
     {
-      "symbol": "VOO",
-      "name": "S&P 500 ETF",
-      "currency": "USD",
-      "current_price": 672.5,
-      "anchor_price": 670.7,
-      "change_pct": 0.27,
-      "status": "⏳ 尚未特價",
-      "action": "繼續定期定額或維持觀望",
-      "small_zone": [
-        654.0,
-        660.58
-      ],
-      "big_zone": [
-        630.79,
-        643.53
-      ],
-      "first_batch_budget": 2500.0,
-      "hunt_reserve_budget": 7500.0
-    },
-    {
       "symbol": "JPM",
       "name": "摩根大通",
       "currency": "USD",
-      "current_price": 305.93,
-      "anchor_price": 304.23,
-      "change_pct": 0.56,
+      "current_price": 307.08,
+      "anchor_price": 305.93,
+      "change_pct": 0.38,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        293.62,
-        296.58
+        295.27,
+        298.23
       ],
       "big_zone": [
-        280.1,
-        285.76
+        281.66,
+        287.36
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
@@ -86,18 +86,18 @@
       "symbol": "EOG",
       "name": "能源探勘",
       "currency": "USD",
-      "current_price": 143.57,
-      "anchor_price": 141.44,
-      "change_pct": 1.51,
+      "current_price": 146.63,
+      "anchor_price": 143.57,
+      "change_pct": 2.13,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        136.51,
-        137.89
+        138.56,
+        139.96
       ],
       "big_zone": [
-        128.82,
-        131.42
+        130.76,
+        133.4
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0

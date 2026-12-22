@@ -1,12 +1,12 @@
 {
-  "total_predictions": 654,
-  "verified_count": 532,
+  "total_predictions": 668,
+  "verified_count": 546,
   "correct_count": 282,
-  "incorrect_count": 250,
+  "incorrect_count": 264,
   "pending_count": 86,
-  "accuracy_rate": 53.0,
+  "accuracy_rate": 51.6,
   "current_version": 11,
-  "last_updated": "2026-12-22T06:02:27.968794+08:00",
+  "last_updated": "2026-12-23T04:19:18.860135+08:00",
   "version_stats": [
     {
       "version": 1,
@@ -25,13 +25,13 @@
     {
       "version": 10,
       "predictions": 56,
-      "verified": 0,
+      "verified": 14,
       "correct": 0,
-      "accuracy": null
+      "accuracy": 0.0
     },
     {
       "version": 11,
-      "predictions": 14,
+      "predictions": 28,
       "verified": 0,
       "correct": 0,
       "accuracy": null
@@ -45,36 +45,36 @@
       "accuracy": null
     },
     "groq": {
-      "predictions": 654,
-      "verified": 532,
+      "predictions": 668,
+      "verified": 546,
       "correct": 282,
-      "accuracy": 53.0
+      "accuracy": 51.6
     }
   },
-  "expectancy": 0.33,
+  "expectancy": 0.57,
   "avg_win_pct": -0.59,
-  "avg_loss_pct": 1.37,
-  "expectancy_sample_count": 532,
+  "avg_loss_pct": 1.8,
+  "expectancy_sample_count": 546,
   "alpha_stats": {
-    "graded_records": 168,
-    "trade_records": 18,
-    "classification_accuracy_pct": 27.4,
-    "trade_hit_rate_pct": 61.1,
-    "avg_alpha_pct": 0.73,
+    "graded_records": 182,
+    "trade_records": 19,
+    "classification_accuracy_pct": 25.3,
+    "trade_hit_rate_pct": 57.9,
+    "avg_alpha_pct": 0.91,
     "avg_win_pct": 3.16,
-    "avg_loss_pct": 4.2,
-    "expectancy_pct": 0.3
+    "avg_loss_pct": 3.74,
+    "expectancy_pct": 0.25
   },
   "raw_category_accuracy": {
     "buy": {
-      "verified": 38,
+      "verified": 39,
       "correct": 21,
-      "accuracy": 55.3
+      "accuracy": 53.8
     },
     "filter": {
-      "verified": 494,
+      "verified": 507,
       "correct": 261,
-      "accuracy": 52.8
+      "accuracy": 51.5
     }
   },
   "verify_criteria_version": 2,

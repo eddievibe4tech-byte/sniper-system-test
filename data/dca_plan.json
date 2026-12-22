@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T06:02:32.981661+08:00",
+  "updated_at": "2026-12-23T04:19:25.168207+08:00",
   "monthly_budget": 10000,
   "phase": "中性盤整",
   "bond_multiplier": 0.5,
@@ -24,7 +24,7 @@
   "signal": {
     "triggered": false,
     "plain": "未觸發低接，維持紀律扣款",
-    "technical": "乖離 MA200 -1.83%"
+    "technical": "乖離 MA200 -1.89%"
   },
   "roles": [
     {
@@ -138,8 +138,8 @@
   ],
   "calendar_note": "",
   "bond_technical": {
-    "price": 79.98,
-    "bias_ma200_pct": -1.83,
+    "price": 79.89,
+    "bias_ma200_pct": -1.89,
     "at_60d_low": false,
     "proxy": "TLT"
   }

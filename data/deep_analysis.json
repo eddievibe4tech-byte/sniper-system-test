@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2026-12-22T05:57:08.544382+08:00",
+  "analyzed_at": "2026-12-23T04:13:25.313288+08:00",
   "regime": "震盪",
   "high_score_targets": [],
   "all_results": [
@@ -12,65 +12,32 @@
       "gross_margin": 65.85,
       "net_margin": 51.54,
       "eps": 98.24,
-      "inst_buy_days": 4,
-      "margin_change": -551,
-      "change_5d": 7.07,
-      "volatility": 43.21,
-      "ma5": 2086.0,
-      "ma20": 2157.0,
-      "rsi": 43.2,
-      "macd": -32.48,
-      "price_above_ma20": true,
-      "current_price": 2195.0,
+      "inst_buy_days": 1,
+      "margin_change": 555,
+      "change_5d": 7.25,
+      "volatility": 41.91,
+      "ma5": 2115.0,
+      "ma20": 2152.75,
+      "rsi": 37.21,
+      "macd": -30.04,
+      "price_above_ma20": false,
+      "current_price": 2145.0,
       "data_source": "finmind",
-      "ev_score": 50,
-      "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 台積電 數據",
+      "ev_score": 36,
+      "recommendation": "避開",
+      "reason": "震盪市缺法人連買支撐，技術面跌破月線且波動大，基本面營收衰退",
+      "raw_response": "{\"ev_score\": 36, \"recommendation\": \"避開\", \"reason\": \"震盪市缺法人連買支撐，技術面跌破月線且波動大，基本面營收衰退\"}",
       "risk_level": "🟠 高風險",
       "trading_plan": {
-        "entry_type": "now",
-        "entry_zone": [
-          2173.05,
-          2216.95
-        ],
-        "stop_loss": 1957.89,
-        "take_profit_1": 2414.5,
-        "take_profit_2": 2634.0,
-        "risk_reward": 0.93,
-        "action_now": "現在可進場",
-        "status": "🟢 現在可進場",
-        "stop_pct": 10.8,
-        "exit_strategy": {
-          "initial_stop": 1957.89,
-          "stage_1": {
-            "target": 2414.5,
-            "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（2414.5）"
-          },
-          "stage_2": {
-            "target": 2634.0,
-            "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（2634.0）"
-          },
-          "stage_3": {
-            "action": "剩餘 1/3 設 MA20 移動停利",
-            "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 2157.0
-          },
-          "time_stop": {
-            "days": 20,
-            "action": "持有 20 天未達 +10% 則出場",
-            "reason": "避免機會成本"
-          },
-          "technical_exit": {
-            "rsi_overbought": 75,
-            "action": "RSI > 75 或跌破 MA50 出場",
-            "reason": "技術面轉弱",
-            "rsi_current": 43.2,
-            "ma50": null,
-            "ma50_available": false
-          }
-        }
+        "entry_type": "none",
+        "entry_zone": null,
+        "stop_loss": null,
+        "take_profit_1": null,
+        "take_profit_2": null,
+        "risk_reward": null,
+        "action_now": "不進場",
+        "status": "🔴 無交易計畫",
+        "exit_strategy": null
       },
       "signal_tag": "短線狙擊"
     },
@@ -84,64 +51,31 @@
       "net_margin": 13.79,
       "eps": 33.3,
       "inst_buy_days": 1,
-      "margin_change": 11,
-      "change_5d": 18.09,
-      "volatility": 81.84,
-      "ma5": 1017.0,
-      "ma20": 1074.75,
-      "rsi": 45.88,
-      "macd": -23.48,
-      "price_above_ma20": true,
-      "current_price": 1110.0,
+      "margin_change": 40,
+      "change_5d": 15.34,
+      "volatility": 82.99,
+      "ma5": 1045.2,
+      "ma20": 1073.5,
+      "rsi": 45.2,
+      "macd": -23.44,
+      "price_above_ma20": false,
+      "current_price": 1060.0,
       "data_source": "finmind",
-      "ev_score": 50,
-      "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 台達電 數據",
+      "ev_score": 38,
+      "recommendation": "避開",
+      "reason": "融資暴增追高、法人未連買、震盪市風險高",
+      "raw_response": "{\"ev_score\": 38, \"recommendation\": \"避開\", \"reason\": \"融資暴增追高、法人未連買、震盪市風險高\"}",
       "risk_level": "🔴 極高風險",
       "trading_plan": {
-        "entry_type": "pullback",
-        "entry_zone": [
-          1074.75,
-          1096.25
-        ],
-        "stop_loss": 955.24,
-        "take_profit_1": 1194.05,
-        "take_profit_2": 1302.6,
-        "risk_reward": 0.83,
-        "action_now": "等回踩，不追價",
-        "status": "⏳ 等回踩 MA20",
-        "stop_pct": 12.0,
-        "exit_strategy": {
-          "initial_stop": 955.24,
-          "stage_1": {
-            "target": 1194.05,
-            "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（1194.05）"
-          },
-          "stage_2": {
-            "target": 1302.6,
-            "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（1302.6）"
-          },
-          "stage_3": {
-            "action": "剩餘 1/3 設 MA20 移動停利",
-            "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 1074.75
-          },
-          "time_stop": {
-            "days": 20,
-            "action": "持有 20 天未達 +10% 則出場",
-            "reason": "避免機會成本"
-          },
-          "technical_exit": {
-            "rsi_overbought": 75,
-            "action": "RSI > 75 或跌破 MA50 出場",
-            "reason": "技術面轉弱",
-            "rsi_current": 45.9,
-            "ma50": null,
-            "ma50_available": false
-          }
-        }
+        "entry_type": "none",
+        "entry_zone": null,
+        "stop_loss": null,
+        "take_profit_1": null,
+        "take_profit_2": null,
+        "risk_reward": null,
+        "action_now": "不進場",
+        "status": "🔴 無交易計畫",
+        "exit_strategy": null
       },
       "signal_tag": "短線狙擊"
     },
@@ -154,50 +88,51 @@
       "gross_margin": 46.24,
       "net_margin": 16.18,
       "eps": 62.17,
-      "inst_buy_days": 2,
-      "margin_change": -184,
-      "change_5d": 11.01,
-      "volatility": 79.02,
-      "ma5": 3587.0,
-      "ma20": 3738.75,
-      "rsi": 41.32,
-      "macd": -72.32,
+      "inst_buy_days": 0,
+      "margin_change": -120,
+      "change_5d": 11.18,
+      "volatility": 69.33,
+      "ma5": 3662.0,
+      "ma20": 3722.75,
+      "rsi": 44.48,
+      "macd": -63.54,
       "price_above_ma20": true,
-      "current_price": 3830.0,
+      "current_price": 3730.0,
       "data_source": "finmind",
-      "ev_score": 50,
+      "ev_score": 63,
       "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 聯發科 數據",
+      "reason": "基本面優但震盪市缺法人護航、高波動風險，待回檔確認量能",
+      "raw_response": "{\"ev_score\": 63, \"recommendation\": \"觀望\", \"reason\": \"基本面優但震盪市缺法人護航、高波動風險，待回檔確認量能\"}",
       "risk_level": "🔴 極高風險",
       "trading_plan": {
         "entry_type": "now",
         "entry_zone": [
-          3791.7,
-          3868.3
+          3692.7,
+          3767.3
         ],
-        "stop_loss": 3370.4,
-        "take_profit_1": 4213.0,
-        "take_profit_2": 4596.0,
+        "stop_loss": 3282.4,
+        "take_profit_1": 4103.0,
+        "take_profit_2": 4476.0,
         "risk_reward": 0.83,
         "action_now": "現在可進場",
         "status": "🟢 現在可進場",
         "stop_pct": 12.0,
         "exit_strategy": {
-          "initial_stop": 3370.4,
+          "initial_stop": 3282.4,
           "stage_1": {
-            "target": 4213.0,
+            "target": 4103.0,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（4213.0）"
+            "trigger": "漲幅達 +10%（4103.0）"
           },
           "stage_2": {
-            "target": 4596.0,
+            "target": 4476.0,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（4596.0）"
+            "trigger": "漲幅達 +20%（4476.0）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 3738.75
+            "moving_stop": 3722.75
           },
           "time_stop": {
             "days": 20,
@@ -208,7 +143,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 41.3,
+            "rsi_current": 44.5,
             "ma50": null,
             "ma50_available": false
           }
@@ -226,31 +161,65 @@
       "net_margin": null,
       "eps": 10.08,
       "inst_buy_days": 2,
-      "margin_change": 6,
-      "change_5d": 7.47,
-      "volatility": 53.52,
-      "ma5": 125.7,
-      "ma20": 130.25,
-      "rsi": 37.21,
-      "macd": -4.79,
+      "margin_change": -7,
+      "change_5d": 8.94,
+      "volatility": 45.41,
+      "ma5": 127.8,
+      "ma20": 129.47,
+      "rsi": 38.1,
+      "macd": -4.06,
       "price_above_ma20": false,
-      "current_price": 129.5,
+      "current_price": 128.0,
       "data_source": "finmind",
       "ev_score": 45,
-      "recommendation": "避開",
-      "reason": "震盪市缺法人支撐,波動風險高",
-      "raw_response": "{\"ev_score\": 45, \"recommendation\": \"避開\", \"reason\": \"震盪市缺法人支撐,波動風險高\"}",
+      "recommendation": "觀望",
+      "reason": "震盪市缺法人強力支撐，股價站上MA20前觀望",
+      "raw_response": "{\"ev_score\": 45, \"recommendation\": \"觀望\", \"reason\": \"震盪市缺法人強力支撐，股價站上MA20前觀望\"}",
       "risk_level": "🔴 極高風險",
       "trading_plan": {
-        "entry_type": "none",
-        "entry_zone": null,
-        "stop_loss": null,
-        "take_profit_1": null,
-        "take_profit_2": null,
-        "risk_reward": null,
-        "action_now": "不進場",
-        "status": "🔴 無交易計畫",
-        "exit_strategy": null
+        "entry_type": "reclaim",
+        "entry_zone": [
+          129.47,
+          132.06
+        ],
+        "stop_loss": 115.92,
+        "take_profit_1": 143.84,
+        "take_profit_2": 156.92,
+        "risk_reward": 0.88,
+        "action_now": "等站回 MA20",
+        "status": "⏳ 等站回 MA20",
+        "stop_pct": 11.4,
+        "exit_strategy": {
+          "initial_stop": 115.92,
+          "stage_1": {
+            "target": 143.84,
+            "action": "賣 1/3，停損上移至成本價",
+            "trigger": "漲幅達 +10%（143.84）"
+          },
+          "stage_2": {
+            "target": 156.92,
+            "action": "再賣 1/3，停損上移至 +10%",
+            "trigger": "漲幅達 +20%（156.92）"
+          },
+          "stage_3": {
+            "action": "剩餘 1/3 設 MA20 移動停利",
+            "trigger": "跌破 MA20 全數出場",
+            "moving_stop": 129.47
+          },
+          "time_stop": {
+            "days": 20,
+            "action": "持有 20 天未達 +10% 則出場",
+            "reason": "避免機會成本"
+          },
+          "technical_exit": {
+            "rsi_overbought": 75,
+            "action": "RSI > 75 或跌破 MA50 出場",
+            "reason": "技術面轉弱",
+            "rsi_current": 38.1,
+            "ma50": null,
+            "ma50_available": false
+          }
+        }
       },
       "signal_tag": "短線狙擊"
     },
@@ -263,50 +232,51 @@
       "gross_margin": 6.04,
       "net_margin": 2.64,
       "eps": 16.53,
-      "inst_buy_days": 0,
-      "margin_change": -407,
-      "change_5d": 9.09,
-      "volatility": 52.34,
-      "ma5": 216.9,
-      "ma20": 217.82,
+      "inst_buy_days": 1,
+      "margin_change": -155,
+      "change_5d": 9.47,
+      "volatility": 38.77,
+      "ma5": 220.8,
+      "ma20": 217.78,
       "rsi": 51.2,
-      "macd": -0.71,
+      "macd": -0.09,
       "price_above_ma20": true,
-      "current_price": 228.0,
+      "current_price": 225.5,
       "data_source": "finmind",
-      "ev_score": 50,
+      "ev_score": 52,
       "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 鴻海 數據",
-      "risk_level": "🔴 極高風險",
+      "reason": "震盪市缺法人連買佐證，營收衰退波動大",
+      "raw_response": "{\"ev_score\": 52, \"recommendation\": \"觀望\", \"reason\": \"震盪市缺法人連買佐證，營收衰退波動大\"}",
+      "risk_level": "🟠 高風險",
       "trading_plan": {
         "entry_type": "pullback",
         "entry_zone": [
-          217.82,
-          222.18
+          217.78,
+          222.14
         ],
-        "stop_loss": 193.6,
-        "take_profit_1": 242.0,
-        "take_profit_2": 264.0,
-        "risk_reward": 0.83,
+        "stop_loss": 198.64,
+        "take_profit_1": 241.95,
+        "take_profit_2": 263.95,
+        "risk_reward": 1.03,
         "action_now": "等回踩，不追價",
         "status": "⏳ 等回踩 MA20",
-        "stop_pct": 12.0,
+        "stop_pct": 9.7,
         "exit_strategy": {
-          "initial_stop": 193.6,
+          "initial_stop": 198.64,
           "stage_1": {
-            "target": 242.0,
+            "target": 241.95,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（242.0）"
+            "trigger": "漲幅達 +10%（241.95）"
           },
           "stage_2": {
-            "target": 264.0,
+            "target": 263.95,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（264.0）"
+            "trigger": "漲幅達 +20%（263.95）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 217.82
+            "moving_stop": 217.78
           },
           "time_stop": {
             "days": 20,
@@ -335,49 +305,50 @@
       "net_margin": 2.81,
       "eps": 24.51,
       "inst_buy_days": 0,
-      "margin_change": -76,
-      "change_5d": 7.74,
-      "volatility": 50.85,
-      "ma5": 271.9,
-      "ma20": 271.45,
-      "rsi": 56.08,
-      "macd": 0.93,
+      "margin_change": -132,
+      "change_5d": 10.83,
+      "volatility": 40.58,
+      "ma5": 277.5,
+      "ma20": 271.65,
+      "rsi": 59.03,
+      "macd": 2.1,
       "price_above_ma20": true,
-      "current_price": 285.5,
+      "current_price": 286.5,
       "data_source": "finmind",
-      "ev_score": 50,
+      "ev_score": 52,
       "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 廣達 數據",
-      "risk_level": "🔴 極高風險",
+      "reason": "震盪市缺法人買超，波動率高，技術突破存疑",
+      "raw_response": "{\"ev_score\": 52, \"recommendation\": \"觀望\", \"reason\": \"震盪市缺法人買超，波動率高，技術突破存疑\"}",
+      "risk_level": "🟠 高風險",
       "trading_plan": {
         "entry_type": "pullback",
         "entry_zone": [
-          271.45,
-          276.88
+          271.65,
+          277.08
         ],
-        "stop_loss": 241.26,
-        "take_profit_1": 301.58,
-        "take_profit_2": 329.0,
-        "risk_reward": 0.83,
+        "stop_loss": 246.53,
+        "take_profit_1": 301.8,
+        "take_profit_2": 329.24,
+        "risk_reward": 0.99,
         "action_now": "等回踩，不追價",
         "status": "⏳ 等回踩 MA20",
-        "stop_pct": 12.0,
+        "stop_pct": 10.1,
         "exit_strategy": {
-          "initial_stop": 241.26,
+          "initial_stop": 246.53,
           "stage_1": {
-            "target": 301.58,
+            "target": 301.8,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（301.58）"
+            "trigger": "漲幅達 +10%（301.8）"
           },
           "stage_2": {
-            "target": 329.0,
+            "target": 329.24,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（329.0）"
+            "trigger": "漲幅達 +20%（329.24）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 271.45
+            "moving_stop": 271.65
           },
           "time_stop": {
             "days": 20,
@@ -388,7 +359,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 56.1,
+            "rsi_current": 59.0,
             "ma50": null,
             "ma50_available": false
           }
@@ -405,68 +376,34 @@
       "gross_margin": 20.8,
       "net_margin": 10.03,
       "eps": 17.42,
-      "inst_buy_days": 3,
-      "margin_change": -232,
-      "change_5d": 8.73,
-      "volatility": 78.84,
-      "ma5": 516.5,
+      "inst_buy_days": 0,
+      "margin_change": 93,
+      "change_5d": 9.84,
+      "volatility": 73.32,
+      "ma5": 526.0,
       "ma20": 531.38,
-      "rsi": 45.64,
-      "macd": -3.61,
-      "price_above_ma20": true,
-      "current_price": 548.0,
+      "rsi": 43.82,
+      "macd": -4.09,
+      "price_above_ma20": false,
+      "current_price": 530.0,
       "data_source": "finmind",
-      "ev_score": 62,
-      "recommendation": "謹慎買入",
-      "reason": "技術轉強法人買，高波動高估值謹慎",
-      "raw_response": "{\"ev_score\": 62, \"recommendation\": \"謹慎買入\", \"reason\": \"技術轉強法人買，高波動高估值謹慎\"}",
+      "ev_score": 42,
+      "recommendation": "避開",
+      "reason": "震盪市無法人買超、融資急增追高、價跌破均線、高波動風險",
+      "raw_response": "{\"ev_score\": 42, \"recommendation\": \"避開\", \"reason\": \"震盪市無法人買超、融資急增追高、價跌破均線、高波動風險\"}",
       "risk_level": "🔴 極高風險",
       "trading_plan": {
-        "entry_type": "pullback",
-        "entry_zone": [
-          531.38,
-          542.01
-        ],
-        "stop_loss": 472.29,
-        "take_profit_1": 590.36,
-        "take_profit_2": 644.03,
-        "risk_reward": 0.83,
-        "action_now": "等回踩，不追價",
-        "status": "⏳ 等回踩 MA20",
-        "stop_pct": 12.0,
-        "exit_strategy": {
-          "initial_stop": 472.29,
-          "stage_1": {
-            "target": 590.36,
-            "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（590.36）"
-          },
-          "stage_2": {
-            "target": 644.03,
-            "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（644.03）"
-          },
-          "stage_3": {
-            "action": "剩餘 1/3 設 MA20 移動停利",
-            "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 531.38
-          },
-          "time_stop": {
-            "days": 20,
-            "action": "持有 20 天未達 +10% 則出場",
-            "reason": "避免機會成本"
-          },
-          "technical_exit": {
-            "rsi_overbought": 75,
-            "action": "RSI > 75 或跌破 MA50 出場",
-            "reason": "技術面轉弱",
-            "rsi_current": 45.6,
-            "ma50": null,
-            "ma50_available": false
-          }
-        }
+        "entry_type": "none",
+        "entry_zone": null,
+        "stop_loss": null,
+        "take_profit_1": null,
+        "take_profit_2": null,
+        "risk_reward": null,
+        "action_now": "不進場",
+        "status": "🔴 無交易計畫",
+        "exit_strategy": null
       },
-      "signal_tag": "長線配置"
+      "signal_tag": "短線狙擊"
     },
     {
       "code": "3017",
@@ -477,50 +414,51 @@
       "gross_margin": 30.83,
       "net_margin": 18.92,
       "eps": 90.46,
-      "inst_buy_days": 3,
-      "margin_change": 5,
-      "change_5d": 6.42,
-      "volatility": 96.48,
-      "ma5": 2427.0,
-      "ma20": 2620.75,
-      "rsi": 38.38,
-      "macd": -90.75,
+      "inst_buy_days": 0,
+      "margin_change": -91,
+      "change_5d": 6.35,
+      "volatility": 98.39,
+      "ma5": 2455.0,
+      "ma20": 2608.0,
+      "rsi": 36.93,
+      "macd": -103.31,
       "price_above_ma20": false,
-      "current_price": 2485.0,
+      "current_price": 2345.0,
       "data_source": "finmind",
-      "ev_score": 50,
+      "ev_score": 41,
       "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 奇鋐 數據",
+      "reason": "價跌破MA20、波動率極高、無法人買超，震盪市降級觀望",
+      "raw_response": "{\"ev_score\": 41, \"recommendation\": \"觀望\", \"reason\": \"價跌破MA20、波動率極高、無法人買超，震盪市降級觀望\"}",
       "risk_level": "🔴 極高風險",
       "trading_plan": {
         "entry_type": "reclaim",
         "entry_zone": [
-          2620.75,
-          2673.16
+          2608.0,
+          2660.16
         ],
-        "stop_loss": 2329.32,
-        "take_profit_1": 2911.65,
-        "take_profit_2": 3176.35,
+        "stop_loss": 2317.99,
+        "take_profit_1": 2897.49,
+        "take_profit_2": 3160.9,
         "risk_reward": 0.83,
         "action_now": "等站回 MA20",
         "status": "⏳ 等站回 MA20",
         "stop_pct": 12.0,
         "exit_strategy": {
-          "initial_stop": 2329.32,
+          "initial_stop": 2317.99,
           "stage_1": {
-            "target": 2911.65,
+            "target": 2897.49,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（2911.65）"
+            "trigger": "漲幅達 +10%（2897.49）"
           },
           "stage_2": {
-            "target": 3176.35,
+            "target": 3160.9,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（3176.35）"
+            "trigger": "漲幅達 +20%（3160.9）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 2620.75
+            "moving_stop": 2608.0
           },
           "time_stop": {
             "days": 20,
@@ -531,7 +469,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 38.4,
+            "rsi_current": 36.9,
             "ma50": null,
             "ma50_available": false
           }
@@ -548,50 +486,51 @@
       "gross_margin": 23.74,
       "net_margin": 11.07,
       "eps": 2.83,
-      "inst_buy_days": 2,
-      "margin_change": -229,
-      "change_5d": 9.09,
-      "volatility": 60.03,
-      "ma5": 56.76,
-      "ma20": 57.94,
-      "rsi": 45.87,
-      "macd": -0.35,
+      "inst_buy_days": 3,
+      "margin_change": -219,
+      "change_5d": 12.71,
+      "volatility": 52.18,
+      "ma5": 58.12,
+      "ma20": 58.02,
+      "rsi": 51.58,
+      "macd": -0.1,
       "price_above_ma20": true,
-      "current_price": 60.0,
+      "current_price": 60.3,
       "data_source": "finmind",
-      "ev_score": 50,
-      "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 東元 數據",
+      "ev_score": 62,
+      "recommendation": "謹慎買入",
+      "reason": "技術偏強、法人買超、波動高風險",
+      "raw_response": "{\"ev_score\": 62, \"recommendation\": \"謹慎買入\", \"reason\": \"技術偏強、法人買超、波動高風險\"}",
       "risk_level": "🔴 極高風險",
       "trading_plan": {
         "entry_type": "pullback",
         "entry_zone": [
-          57.94,
-          59.1
+          58.02,
+          59.18
         ],
-        "stop_loss": 51.5,
-        "take_profit_1": 64.37,
-        "take_profit_2": 70.22,
+        "stop_loss": 51.57,
+        "take_profit_1": 64.46,
+        "take_profit_2": 70.32,
         "risk_reward": 0.83,
         "action_now": "等回踩，不追價",
         "status": "⏳ 等回踩 MA20",
         "stop_pct": 12.0,
         "exit_strategy": {
-          "initial_stop": 51.5,
+          "initial_stop": 51.57,
           "stage_1": {
-            "target": 64.37,
+            "target": 64.46,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（64.37）"
+            "trigger": "漲幅達 +10%（64.46）"
           },
           "stage_2": {
-            "target": 70.22,
+            "target": 70.32,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（70.22）"
+            "trigger": "漲幅達 +20%（70.32）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 57.94
+            "moving_stop": 58.02
           },
           "time_stop": {
             "days": 20,
@@ -602,13 +541,13 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 45.9,
+            "rsi_current": 51.6,
             "ma50": null,
             "ma50_available": false
           }
         }
       },
-      "signal_tag": "短線狙擊"
+      "signal_tag": "長線配置"
     },
     {
       "code": "1519",
@@ -620,49 +559,50 @@
       "net_margin": 21.5,
       "eps": 15.31,
       "inst_buy_days": 3,
-      "margin_change": -21,
-      "change_5d": 27.5,
-      "volatility": 90.07,
-      "ma5": 566.8,
-      "ma20": 519.75,
-      "rsi": 60.73,
-      "macd": 25.32,
+      "margin_change": -91,
+      "change_5d": 24.84,
+      "volatility": 84.6,
+      "ma5": 590.8,
+      "ma20": 526.52,
+      "rsi": 64.29,
+      "macd": 27.2,
       "price_above_ma20": true,
-      "current_price": 619.0,
+      "current_price": 603.0,
       "data_source": "finmind",
-      "ev_score": 50,
+      "ev_score": 65,
       "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 華城 數據",
+      "reason": "震盪市偏離MA20過大，波動率極高風險極大",
+      "raw_response": "{\"ev_score\": 65, \"recommendation\": \"觀望\", \"reason\": \"震盪市偏離MA20過大，波動率極高風險極大\"}",
       "risk_level": "🔴 極高風險",
       "trading_plan": {
         "entry_type": "pullback",
         "entry_zone": [
-          519.75,
-          530.14
+          526.52,
+          537.05
         ],
-        "stop_loss": 461.95,
-        "take_profit_1": 577.44,
-        "take_profit_2": 629.94,
+        "stop_loss": 467.97,
+        "take_profit_1": 584.96,
+        "take_profit_2": 638.14,
         "risk_reward": 0.83,
         "action_now": "等回踩，不追價",
         "status": "⏳ 等回踩 MA20",
         "stop_pct": 12.0,
         "exit_strategy": {
-          "initial_stop": 461.95,
+          "initial_stop": 467.97,
           "stage_1": {
-            "target": 577.44,
+            "target": 584.96,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（577.44）"
+            "trigger": "漲幅達 +10%（584.96）"
           },
           "stage_2": {
-            "target": 629.94,
+            "target": 638.14,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（629.94）"
+            "trigger": "漲幅達 +20%（638.14）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 519.75
+            "moving_stop": 526.52
           },
           "time_stop": {
             "days": 20,
@@ -673,7 +613,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 60.7,
+            "rsi_current": 64.3,
             "ma50": null,
             "ma50_available": false
           }
@@ -690,50 +630,51 @@
       "gross_margin": 31.71,
       "net_margin": 31.87,
       "eps": 6.77,
-      "inst_buy_days": 3,
-      "margin_change": 458,
-      "change_5d": 7.39,
-      "volatility": 63.14,
-      "ma5": 84.6,
-      "ma20": 88.29,
-      "rsi": 41.04,
-      "macd": -1.89,
-      "price_above_ma20": true,
-      "current_price": 88.6,
+      "inst_buy_days": 1,
+      "margin_change": 225,
+      "change_5d": 7.78,
+      "volatility": 51.28,
+      "ma5": 85.84,
+      "ma20": 87.73,
+      "rsi": 40.11,
+      "macd": -1.79,
+      "price_above_ma20": false,
+      "current_price": 85.9,
       "data_source": "finmind",
-      "ev_score": 50,
+      "ev_score": 40,
       "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 聯電 數據",
+      "reason": "股價站上MA20乏力、法人買超天數短、波動率高、震盪市缺乏動能",
+      "raw_response": "{\"ev_score\": 40, \"recommendation\": \"觀望\", \"reason\": \"股價站上MA20乏力、法人買超天數短、波動率高、震盪市缺乏動能\"}",
       "risk_level": "🔴 極高風險",
       "trading_plan": {
-        "entry_type": "now",
+        "entry_type": "reclaim",
         "entry_zone": [
-          87.71,
-          89.49
+          87.73,
+          89.48
         ],
         "stop_loss": 77.97,
-        "take_profit_1": 97.46,
-        "take_profit_2": 106.32,
+        "take_profit_1": 97.47,
+        "take_profit_2": 106.33,
         "risk_reward": 0.83,
-        "action_now": "現在可進場",
-        "status": "🟢 現在可進場",
+        "action_now": "等站回 MA20",
+        "status": "⏳ 等站回 MA20",
         "stop_pct": 12.0,
         "exit_strategy": {
           "initial_stop": 77.97,
           "stage_1": {
-            "target": 97.46,
+            "target": 97.47,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（97.46）"
+            "trigger": "漲幅達 +10%（97.47）"
           },
           "stage_2": {
-            "target": 106.32,
+            "target": 106.33,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（106.32）"
+            "trigger": "漲幅達 +20%（106.33）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 88.29
+            "moving_stop": 87.73
           },
           "time_stop": {
             "days": 20,
@@ -744,7 +685,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 41.0,
+            "rsi_current": 40.1,
             "ma50": null,
             "ma50_available": false
           }
@@ -762,49 +703,50 @@
       "net_margin": null,
       "eps": 8.52,
       "inst_buy_days": 3,
-      "margin_change": -41,
-      "change_5d": 3.21,
-      "volatility": 40.59,
-      "ma5": 93.32,
-      "ma20": 97.53,
-      "rsi": 36.36,
-      "macd": -3.03,
+      "margin_change": -31,
+      "change_5d": 5.85,
+      "volatility": 38.35,
+      "ma5": 94.38,
+      "ma20": 97.1,
+      "rsi": 38.31,
+      "macd": -2.53,
       "price_above_ma20": false,
-      "current_price": 96.5,
+      "current_price": 95.9,
       "data_source": "finmind",
       "ev_score": 50,
       "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 國泰金 數據",
+      "reason": "價跌破月線，震盪市法人支撐不足，高波動風險",
+      "raw_response": "{\"ev_score\": 50, \"recommendation\": \"觀望\", \"reason\": \"價跌破月線，震盪市法人支撐不足，高波動風險\"}",
       "risk_level": "🟠 高風險",
       "trading_plan": {
         "entry_type": "reclaim",
         "entry_zone": [
-          97.53,
-          99.48
+          97.1,
+          99.04
         ],
-        "stop_loss": 88.51,
-        "take_profit_1": 108.36,
-        "take_profit_2": 118.21,
-        "risk_reward": 0.99,
+        "stop_loss": 88.67,
+        "take_profit_1": 107.88,
+        "take_profit_2": 117.69,
+        "risk_reward": 1.04,
         "action_now": "等站回 MA20",
         "status": "⏳ 等站回 MA20",
-        "stop_pct": 10.1,
+        "stop_pct": 9.6,
         "exit_strategy": {
-          "initial_stop": 88.51,
+          "initial_stop": 88.67,
           "stage_1": {
-            "target": 108.36,
+            "target": 107.88,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（108.36）"
+            "trigger": "漲幅達 +10%（107.88）"
           },
           "stage_2": {
-            "target": 118.21,
+            "target": 117.69,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（118.21）"
+            "trigger": "漲幅達 +20%（117.69）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 97.53
+            "moving_stop": 97.1
           },
           "time_stop": {
             "days": 20,
@@ -815,7 +757,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 36.4,
+            "rsi_current": 38.3,
             "ma50": null,
             "ma50_available": false
           }
@@ -833,49 +775,50 @@
       "net_margin": 17.53,
       "eps": 5.45,
       "inst_buy_days": 3,
-      "margin_change": 1,
-      "change_5d": 2.07,
-      "volatility": 20.27,
+      "margin_change": 32,
+      "change_5d": 0.0,
+      "volatility": 20.03,
       "ma5": 172.4,
-      "ma20": 166.75,
-      "rsi": 70.0,
-      "macd": 2.72,
+      "ma20": 167.15,
+      "rsi": 74.47,
+      "macd": 2.91,
       "price_above_ma20": true,
       "current_price": 172.5,
       "data_source": "finmind",
-      "ev_score": 50,
-      "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 中華電 數據",
+      "ev_score": 60,
+      "recommendation": "謹慎買入",
+      "reason": "法人買超支撐，但RSI超買且營收負成長",
+      "raw_response": "{\"ev_score\": 60, \"recommendation\": \"謹慎買入\", \"reason\": \"法人買超支撐，但RSI超買且營收負成長\"}",
       "risk_level": "🟡 中風險",
       "trading_plan": {
         "entry_type": "pullback",
         "entry_zone": [
-          166.75,
-          170.09
+          167.15,
+          170.49
         ],
-        "stop_loss": 158.31,
-        "take_profit_1": 185.26,
-        "take_profit_2": 202.1,
+        "stop_loss": 158.69,
+        "take_profit_1": 185.7,
+        "take_profit_2": 202.59,
         "risk_reward": 1.67,
         "action_now": "等回踩，不追價",
         "status": "⏳ 等回踩 MA20",
         "stop_pct": 6.0,
         "exit_strategy": {
-          "initial_stop": 158.31,
+          "initial_stop": 158.69,
           "stage_1": {
-            "target": 185.26,
+            "target": 185.7,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（185.26）"
+            "trigger": "漲幅達 +10%（185.7）"
           },
           "stage_2": {
-            "target": 202.1,
+            "target": 202.59,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（202.1）"
+            "trigger": "漲幅達 +20%（202.59）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 166.75
+            "moving_stop": 167.15
           },
           "time_stop": {
             "days": 20,
@@ -886,13 +829,13 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 70.0,
+            "rsi_current": 74.5,
             "ma50": null,
             "ma50_available": false
           }
         }
       },
-      "signal_tag": "短線狙擊"
+      "signal_tag": "長線配置"
     },
     {
       "code": "2002",
@@ -903,50 +846,51 @@
       "gross_margin": 5.53,
       "net_margin": 1.01,
       "eps": 0.04,
-      "inst_buy_days": 4,
-      "margin_change": -107,
-      "change_5d": 2.63,
-      "volatility": 37.06,
-      "ma5": 17.21,
-      "ma20": 17.41,
-      "rsi": 46.3,
-      "macd": -0.09,
-      "price_above_ma20": true,
-      "current_price": 17.55,
+      "inst_buy_days": 2,
+      "margin_change": -1018,
+      "change_5d": 2.65,
+      "volatility": 35.88,
+      "ma5": 17.3,
+      "ma20": 17.4,
+      "rsi": 49.02,
+      "macd": -0.07,
+      "price_above_ma20": false,
+      "current_price": 17.4,
       "data_source": "finmind",
-      "ev_score": 50,
+      "ev_score": 45,
       "recommendation": "觀望",
-      "reason": "AI 分析失敗，請手動檢視 中鋼 數據",
+      "reason": "基本面疲軟、法人買超天數短、震盪市缺乏動能",
+      "raw_response": "{\"ev_score\": 45, \"recommendation\": \"觀望\", \"reason\": \"基本面疲軟、法人買超天數短、震盪市缺乏動能\"}",
       "risk_level": "🟠 高風險",
       "trading_plan": {
         "entry_type": "now",
         "entry_zone": [
-          17.37,
-          17.73
+          17.23,
+          17.57
         ],
-        "stop_loss": 15.92,
-        "take_profit_1": 19.31,
-        "take_profit_2": 21.06,
-        "risk_reward": 1.08,
+        "stop_loss": 15.84,
+        "take_profit_1": 19.14,
+        "take_profit_2": 20.88,
+        "risk_reward": 1.11,
         "action_now": "現在可進場",
         "status": "🟢 現在可進場",
-        "stop_pct": 9.3,
+        "stop_pct": 9.0,
         "exit_strategy": {
-          "initial_stop": 15.92,
+          "initial_stop": 15.84,
           "stage_1": {
-            "target": 19.31,
+            "target": 19.14,
             "action": "賣 1/3，停損上移至成本價",
-            "trigger": "漲幅達 +10%（19.31）"
+            "trigger": "漲幅達 +10%（19.14）"
           },
           "stage_2": {
-            "target": 21.06,
+            "target": 20.88,
             "action": "再賣 1/3，停損上移至 +10%",
-            "trigger": "漲幅達 +20%（21.06）"
+            "trigger": "漲幅達 +20%（20.88）"
           },
           "stage_3": {
             "action": "剩餘 1/3 設 MA20 移動停利",
             "trigger": "跌破 MA20 全數出場",
-            "moving_stop": 17.41
+            "moving_stop": 17.4
           },
           "time_stop": {
             "days": 20,
@@ -957,7 +901,7 @@
             "rsi_overbought": 75,
             "action": "RSI > 75 或跌破 MA50 出場",
             "reason": "技術面轉弱",
-            "rsi_current": 46.3,
+            "rsi_current": 49.0,
             "ma50": null,
             "ma50_available": false
           }
