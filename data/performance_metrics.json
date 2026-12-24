@@ -1,12 +1,12 @@
 {
-  "total_predictions": 682,
-  "verified_count": 546,
-  "correct_count": 282,
-  "incorrect_count": 264,
+  "total_predictions": 696,
+  "verified_count": 560,
+  "correct_count": 285,
+  "incorrect_count": 275,
   "pending_count": 100,
-  "accuracy_rate": 51.6,
+  "accuracy_rate": 50.9,
   "current_version": 11,
-  "last_updated": "2026-12-24T04:57:26.361406+08:00",
+  "last_updated": "2026-12-25T03:47:08.660106+08:00",
   "version_stats": [
     {
       "version": 1,
@@ -25,13 +25,13 @@
     {
       "version": 10,
       "predictions": 56,
-      "verified": 14,
-      "correct": 0,
-      "accuracy": 0.0
+      "verified": 28,
+      "correct": 3,
+      "accuracy": 10.7
     },
     {
       "version": 11,
-      "predictions": 42,
+      "predictions": 56,
       "verified": 0,
       "correct": 0,
       "accuracy": null
@@ -45,36 +45,36 @@
       "accuracy": null
     },
     "groq": {
-      "predictions": 682,
-      "verified": 546,
-      "correct": 282,
-      "accuracy": 51.6
+      "predictions": 696,
+      "verified": 560,
+      "correct": 285,
+      "accuracy": 50.9
     }
   },
-  "expectancy": 0.57,
-  "avg_win_pct": -0.59,
-  "avg_loss_pct": 1.8,
-  "expectancy_sample_count": 546,
+  "expectancy": 0.66,
+  "avg_win_pct": -0.54,
+  "avg_loss_pct": 1.9,
+  "expectancy_sample_count": 560,
   "alpha_stats": {
-    "graded_records": 182,
-    "trade_records": 19,
-    "classification_accuracy_pct": 25.3,
-    "trade_hit_rate_pct": 57.9,
-    "avg_alpha_pct": 0.91,
-    "avg_win_pct": 3.16,
-    "avg_loss_pct": 3.74,
-    "expectancy_pct": 0.25
+    "graded_records": 196,
+    "trade_records": 21,
+    "classification_accuracy_pct": 25.0,
+    "trade_hit_rate_pct": 57.1,
+    "avg_alpha_pct": 1.22,
+    "avg_win_pct": 4.11,
+    "avg_loss_pct": 3.61,
+    "expectancy_pct": 0.8
   },
   "raw_category_accuracy": {
     "buy": {
-      "verified": 39,
-      "correct": 21,
-      "accuracy": 53.8
+      "verified": 41,
+      "correct": 22,
+      "accuracy": 53.7
     },
     "filter": {
-      "verified": 507,
-      "correct": 261,
-      "accuracy": 51.5
+      "verified": 519,
+      "correct": 263,
+      "accuracy": 50.7
     }
   },
   "verify_criteria_version": 2,
