@@ -1,47 +1,7 @@
 {
-  "updated_at": "2026-12-25T03:47:16.437143+08:00",
+  "updated_at": "2026-12-26T03:34:31.522158+08:00",
   "strategy_note": "二八分批法：25% 底倉參與，75% 留作特價狩獵金",
   "targets": [
-    {
-      "symbol": "0050",
-      "name": "元大台灣50",
-      "currency": "TWD",
-      "current_price": 87.05,
-      "anchor_price": 90.45,
-      "change_pct": -3.76,
-      "status": "🟢 已達大特價",
-      "action": "動用 70-80% 資金單筆加碼",
-      "small_zone": [
-        88.64,
-        89.54
-      ],
-      "big_zone": [
-        86.41,
-        88.15
-      ],
-      "first_batch_budget": 2500.0,
-      "hunt_reserve_budget": 7500.0
-    },
-    {
-      "symbol": "006208",
-      "name": "富邦台50",
-      "currency": "TWD",
-      "current_price": 196.15,
-      "anchor_price": 203.55,
-      "change_pct": -3.64,
-      "status": "🟢 已達大特價",
-      "action": "動用 70-80% 資金單筆加碼",
-      "small_zone": [
-        199.5,
-        201.5
-      ],
-      "big_zone": [
-        194.47,
-        198.39
-      ],
-      "first_batch_budget": 2500.0,
-      "hunt_reserve_budget": 7500.0
-    },
     {
       "symbol": "VOO",
       "name": "S&P 500 ETF",
@@ -98,6 +58,46 @@
       "big_zone": [
         133.31,
         136.01
+      ],
+      "first_batch_budget": 2500.0,
+      "hunt_reserve_budget": 7500.0
+    },
+    {
+      "symbol": "006208",
+      "name": "富邦台50",
+      "currency": "TWD",
+      "current_price": 200.95,
+      "anchor_price": 196.15,
+      "change_pct": 2.45,
+      "status": "⏳ 尚未特價",
+      "action": "繼續定期定額或維持觀望",
+      "small_zone": [
+        192.24,
+        194.18
+      ],
+      "big_zone": [
+        187.39,
+        191.17
+      ],
+      "first_batch_budget": 2500.0,
+      "hunt_reserve_budget": 7500.0
+    },
+    {
+      "symbol": "0050",
+      "name": "元大台灣50",
+      "currency": "TWD",
+      "current_price": 89.25,
+      "anchor_price": 87.05,
+      "change_pct": 2.53,
+      "status": "⏳ 尚未特價",
+      "action": "繼續定期定額或維持觀望",
+      "small_zone": [
+        85.31,
+        86.17
+      ],
+      "big_zone": [
+        83.16,
+        84.84
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
