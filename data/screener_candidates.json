@@ -1,27 +1,37 @@
 {
   "candidates": [
     {
+      "code": "2301",
+      "name": "光寶科",
+      "industry": "電腦及週邊設備業",
+      "revenue_yoy": 54.46,
+      "inst_buy_days": 3,
+      "current_price": 215.0,
+      "ma20": 207.57,
+      "screened_at": "2026-12-25"
+    },
+    {
       "code": "2317",
       "name": "鴻海",
       "industry": "電子工業",
       "revenue_yoy": 49.33,
-      "inst_buy_days": 4,
-      "current_price": 222.5,
-      "ma20": 216.72,
-      "screened_at": "2026-12-18"
+      "inst_buy_days": 3,
+      "current_price": 225.0,
+      "ma20": 218.85,
+      "screened_at": "2026-12-25"
     },
     {
-      "code": "2002",
-      "name": "中鋼",
-      "industry": "鋼鐵工業",
-      "revenue_yoy": 26.39,
-      "inst_buy_days": 4,
-      "current_price": 17.5,
-      "ma20": 17.38,
-      "screened_at": "2026-12-18"
+      "code": "1519",
+      "name": "華城",
+      "industry": "電機機械",
+      "revenue_yoy": 33.36,
+      "inst_buy_days": 3,
+      "current_price": 611.0,
+      "ma20": 541.12,
+      "screened_at": "2026-12-25"
     }
   ],
-  "updated_at": "2026-12-18T16:41:16.014158",
+  "updated_at": "2026-12-25T17:36:23.231801",
   "rules_applied": "STRICT",
   "error": null
 }
