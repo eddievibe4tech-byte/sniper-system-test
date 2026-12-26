@@ -6,11 +6,11 @@
     "scenario": "動量突破",
     "vix": 14.82,
     "vix_source": "yfinance",
-    "spy_rsi": 55.13,
+    "spy_rsi": 57.49,
     "note": "市場層級象限（VIX + SPY RSI）"
   },
   "error": null,
-  "updated_at": "2026-12-25T01:57:04.256309",
+  "updated_at": "2026-12-26T01:52:50.328145",
   "rules_applied": {
     "vix_panic": 30.0,
     "vix_calm": 20.0,
