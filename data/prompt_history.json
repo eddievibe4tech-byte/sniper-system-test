@@ -1,5 +1,5 @@
 {
-  "current_version": 11,
+  "current_version": 12,
   "versions": [
     {
       "version": 1,
@@ -106,10 +106,20 @@
       "prev_accuracy": 54.4,
       "verified_samples": 518,
       "trigger": "weekly_optimization"
+    },
+    {
+      "version": 12,
+      "prev_version": 11,
+      "created_at": "2026-12-27T16:19:11.930332+08:00",
+      "description": "自動優化·行為樹清洗版（觸發時 v2 分類準確率 50.9%）",
+      "prompt_file": "prompts/main_analysis_v12.txt",
+      "prev_accuracy": 50.9,
+      "verified_samples": 560,
+      "trigger": "weekly_optimization"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-20T15:40:36.291194+08:00",
-    "total_runs": 10
+    "last_updated": "2026-12-27T16:19:11.930361+08:00",
+    "total_runs": 11
   }
 }
