@@ -1,12 +1,12 @@
 {
-  "total_predictions": 710,
-  "verified_count": 560,
-  "correct_count": 285,
-  "incorrect_count": 275,
+  "total_predictions": 724,
+  "verified_count": 574,
+  "correct_count": 289,
+  "incorrect_count": 285,
   "pending_count": 114,
-  "accuracy_rate": 50.9,
-  "current_version": 11,
-  "last_updated": "2026-12-26T03:34:25.786148+08:00",
+  "accuracy_rate": 50.3,
+  "current_version": 12,
+  "last_updated": "2026-12-29T07:40:18.507504+08:00",
   "version_stats": [
     {
       "version": 1,
@@ -25,13 +25,20 @@
     {
       "version": 10,
       "predictions": 56,
-      "verified": 28,
-      "correct": 3,
-      "accuracy": 10.7
+      "verified": 42,
+      "correct": 7,
+      "accuracy": 16.7
     },
     {
       "version": 11,
       "predictions": 70,
+      "verified": 0,
+      "correct": 0,
+      "accuracy": null
+    },
+    {
+      "version": 12,
+      "predictions": 14,
       "verified": 0,
       "correct": 0,
       "accuracy": null
@@ -45,22 +52,22 @@
       "accuracy": null
     },
     "groq": {
-      "predictions": 710,
-      "verified": 560,
-      "correct": 285,
-      "accuracy": 50.9
+      "predictions": 724,
+      "verified": 574,
+      "correct": 289,
+      "accuracy": 50.3
     }
   },
-  "expectancy": 0.66,
-  "avg_win_pct": -0.54,
-  "avg_loss_pct": 1.9,
-  "expectancy_sample_count": 560,
+  "expectancy": 0.64,
+  "avg_win_pct": -0.55,
+  "avg_loss_pct": 1.84,
+  "expectancy_sample_count": 574,
   "alpha_stats": {
-    "graded_records": 196,
+    "graded_records": 210,
     "trade_records": 21,
-    "classification_accuracy_pct": 25.0,
+    "classification_accuracy_pct": 25.2,
     "trade_hit_rate_pct": 57.1,
-    "avg_alpha_pct": 1.22,
+    "avg_alpha_pct": 1.19,
     "avg_win_pct": 4.11,
     "avg_loss_pct": 3.61,
     "expectancy_pct": 0.8
@@ -72,9 +79,9 @@
       "accuracy": 53.7
     },
     "filter": {
-      "verified": 519,
-      "correct": 263,
-      "accuracy": 50.7
+      "verified": 533,
+      "correct": 267,
+      "accuracy": 50.1
     }
   },
   "verify_criteria_version": 2,
