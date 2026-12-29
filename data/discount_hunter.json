@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:40:25.958725+08:00",
+  "updated_at": "2026-12-30T05:05:16.649745+08:00",
   "strategy_note": "二八分批法：25% 底倉參與，75% 留作特價狩獵金",
   "targets": [
     {
@@ -46,18 +46,18 @@
       "symbol": "VOO",
       "name": "S&P 500 ETF",
       "currency": "USD",
-      "current_price": 679.22,
-      "anchor_price": 680.68,
-      "change_pct": -0.21,
+      "current_price": 676.89,
+      "anchor_price": 679.22,
+      "change_pct": -0.34,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        663.73,
-        670.41
+        662.31,
+        668.97
       ],
       "big_zone": [
-        640.18,
-        653.12
+        638.81,
+        651.71
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
@@ -66,18 +66,18 @@
       "symbol": "JPM",
       "name": "摩根大通",
       "currency": "USD",
-      "current_price": 311.42,
-      "anchor_price": 311.5,
-      "change_pct": -0.03,
+      "current_price": 311.21,
+      "anchor_price": 311.42,
+      "change_pct": -0.07,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        300.64,
-        303.66
+        300.57,
+        303.59
       ],
       "big_zone": [
-        286.79,
-        292.59
+        286.72,
+        292.52
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
@@ -86,18 +86,18 @@
       "symbol": "EOG",
       "name": "能源探勘",
       "currency": "USD",
-      "current_price": 148.39,
-      "anchor_price": 147.72,
-      "change_pct": 0.45,
+      "current_price": 150.44,
+      "anchor_price": 148.39,
+      "change_pct": 1.38,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        142.57,
-        144.01
+        143.22,
+        144.66
       ],
       "big_zone": [
-        134.54,
-        137.26
+        135.15,
+        137.89
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
