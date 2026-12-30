@@ -1,83 +1,23 @@
 {
-  "updated_at": "2026-12-30T05:05:16.649745+08:00",
+  "updated_at": "2026-12-31T04:35:28.698235+08:00",
   "strategy_note": "二八分批法：25% 底倉參與，75% 留作特價狩獵金",
   "targets": [
-    {
-      "symbol": "006208",
-      "name": "富邦台50",
-      "currency": "TWD",
-      "current_price": 199.9,
-      "anchor_price": 200.95,
-      "change_pct": -0.52,
-      "status": "⚠️ 接近特價",
-      "action": "準備資金，預先掛限價單",
-      "small_zone": [
-        196.95,
-        198.93
-      ],
-      "big_zone": [
-        191.98,
-        195.86
-      ],
-      "first_batch_budget": 2500.0,
-      "hunt_reserve_budget": 7500.0
-    },
-    {
-      "symbol": "0050",
-      "name": "元大台灣50",
-      "currency": "TWD",
-      "current_price": 88.85,
-      "anchor_price": 89.25,
-      "change_pct": -0.45,
-      "status": "⚠️ 接近特價",
-      "action": "準備資金，預先掛限價單",
-      "small_zone": [
-        87.47,
-        88.35
-      ],
-      "big_zone": [
-        85.27,
-        86.99
-      ],
-      "first_batch_budget": 2500.0,
-      "hunt_reserve_budget": 7500.0
-    },
     {
       "symbol": "VOO",
       "name": "S&P 500 ETF",
       "currency": "USD",
-      "current_price": 676.89,
-      "anchor_price": 679.22,
-      "change_pct": -0.34,
-      "status": "⏳ 尚未特價",
-      "action": "繼續定期定額或維持觀望",
+      "current_price": 670.71,
+      "anchor_price": 676.87,
+      "change_pct": -0.91,
+      "status": "⚠️ 接近特價",
+      "action": "準備資金，預先掛限價單",
       "small_zone": [
-        662.31,
-        668.97
+        660.01,
+        666.65
       ],
       "big_zone": [
-        638.81,
-        651.71
-      ],
-      "first_batch_budget": 2500.0,
-      "hunt_reserve_budget": 7500.0
-    },
-    {
-      "symbol": "JPM",
-      "name": "摩根大通",
-      "currency": "USD",
-      "current_price": 311.21,
-      "anchor_price": 311.42,
-      "change_pct": -0.07,
-      "status": "⏳ 尚未特價",
-      "action": "繼續定期定額或維持觀望",
-      "small_zone": [
-        300.57,
-        303.59
-      ],
-      "big_zone": [
-        286.72,
-        292.52
+        636.6,
+        649.46
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
@@ -86,18 +26,78 @@
       "symbol": "EOG",
       "name": "能源探勘",
       "currency": "USD",
-      "current_price": 150.44,
-      "anchor_price": 148.39,
-      "change_pct": 1.38,
+      "current_price": 149.05,
+      "anchor_price": 150.44,
+      "change_pct": -0.92,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        143.22,
-        144.66
+        145.2,
+        146.66
       ],
       "big_zone": [
-        135.15,
-        137.89
+        137.02,
+        139.78
+      ],
+      "first_batch_budget": 2500.0,
+      "hunt_reserve_budget": 7500.0
+    },
+    {
+      "symbol": "JPM",
+      "name": "摩根大通",
+      "currency": "USD",
+      "current_price": 308.65,
+      "anchor_price": 311.19,
+      "change_pct": -0.82,
+      "status": "⏳ 尚未特價",
+      "action": "繼續定期定額或維持觀望",
+      "small_zone": [
+        300.34,
+        303.36
+      ],
+      "big_zone": [
+        286.52,
+        292.3
+      ],
+      "first_batch_budget": 2500.0,
+      "hunt_reserve_budget": 7500.0
+    },
+    {
+      "symbol": "0050",
+      "name": "元大台灣50",
+      "currency": "TWD",
+      "current_price": 90.8,
+      "anchor_price": 88.85,
+      "change_pct": 2.19,
+      "status": "⏳ 尚未特價",
+      "action": "繼續定期定額或維持觀望",
+      "small_zone": [
+        87.08,
+        87.96
+      ],
+      "big_zone": [
+        84.88,
+        86.6
+      ],
+      "first_batch_budget": 2500.0,
+      "hunt_reserve_budget": 7500.0
+    },
+    {
+      "symbol": "006208",
+      "name": "富邦台50",
+      "currency": "TWD",
+      "current_price": 204.3,
+      "anchor_price": 199.9,
+      "change_pct": 2.2,
+      "status": "⏳ 尚未特價",
+      "action": "繼續定期定額或維持觀望",
+      "small_zone": [
+        195.92,
+        197.88
+      ],
+      "big_zone": [
+        190.97,
+        194.83
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
