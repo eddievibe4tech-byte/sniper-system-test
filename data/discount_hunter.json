@@ -1,43 +1,23 @@
 {
-  "updated_at": "2026-12-31T04:35:28.698235+08:00",
+  "updated_at": "2027-01-01T04:50:51.007628+08:00",
   "strategy_note": "二八分批法：25% 底倉參與，75% 留作特價狩獵金",
   "targets": [
     {
       "symbol": "VOO",
       "name": "S&P 500 ETF",
       "currency": "USD",
-      "current_price": 670.71,
-      "anchor_price": 676.87,
-      "change_pct": -0.91,
+      "current_price": 663.34,
+      "anchor_price": 670.86,
+      "change_pct": -1.12,
       "status": "⚠️ 接近特價",
       "action": "準備資金，預先掛限價單",
       "small_zone": [
-        660.01,
-        666.65
+        654.15,
+        660.73
       ],
       "big_zone": [
-        636.6,
-        649.46
-      ],
-      "first_batch_budget": 2500.0,
-      "hunt_reserve_budget": 7500.0
-    },
-    {
-      "symbol": "EOG",
-      "name": "能源探勘",
-      "currency": "USD",
-      "current_price": 149.05,
-      "anchor_price": 150.44,
-      "change_pct": -0.92,
-      "status": "⏳ 尚未特價",
-      "action": "繼續定期定額或維持觀望",
-      "small_zone": [
-        145.2,
-        146.66
-      ],
-      "big_zone": [
-        137.02,
-        139.78
+        630.95,
+        643.69
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
@@ -46,18 +26,38 @@
       "symbol": "JPM",
       "name": "摩根大通",
       "currency": "USD",
-      "current_price": 308.65,
-      "anchor_price": 311.19,
-      "change_pct": -0.82,
+      "current_price": 304.65,
+      "anchor_price": 308.22,
+      "change_pct": -1.16,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        300.34,
-        303.36
+        297.48,
+        300.46
       ],
       "big_zone": [
-        286.52,
-        292.3
+        283.77,
+        289.51
+      ],
+      "first_batch_budget": 2500.0,
+      "hunt_reserve_budget": 7500.0
+    },
+    {
+      "symbol": "EOG",
+      "name": "能源探勘",
+      "currency": "USD",
+      "current_price": 149.53,
+      "anchor_price": 149.46,
+      "change_pct": 0.05,
+      "status": "⏳ 尚未特價",
+      "action": "繼續定期定額或維持觀望",
+      "small_zone": [
+        144.26,
+        145.7
+      ],
+      "big_zone": [
+        136.12,
+        138.88
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
@@ -66,18 +66,18 @@
       "symbol": "0050",
       "name": "元大台灣50",
       "currency": "TWD",
-      "current_price": 90.8,
-      "anchor_price": 88.85,
-      "change_pct": 2.19,
+      "current_price": 91.5,
+      "anchor_price": 90.8,
+      "change_pct": 0.77,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        87.08,
-        87.96
+        88.99,
+        89.89
       ],
       "big_zone": [
-        84.88,
-        86.6
+        86.74,
+        88.5
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
@@ -86,18 +86,18 @@
       "symbol": "006208",
       "name": "富邦台50",
       "currency": "TWD",
-      "current_price": 204.3,
-      "anchor_price": 199.9,
-      "change_pct": 2.2,
+      "current_price": 205.9,
+      "anchor_price": 204.3,
+      "change_pct": 0.78,
       "status": "⏳ 尚未特價",
       "action": "繼續定期定額或維持觀望",
       "small_zone": [
-        195.92,
-        197.88
+        200.23,
+        202.25
       ],
       "big_zone": [
-        190.97,
-        194.83
+        195.18,
+        199.12
       ],
       "first_batch_budget": 2500.0,
       "hunt_reserve_budget": 7500.0
