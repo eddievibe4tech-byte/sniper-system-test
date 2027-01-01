@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:50:48.657891+08:00",
+  "updated_at": "2027-01-02T05:14:31.423890+08:00",
   "rate_cycle": {
     "phase": "Phase 4: 通膨反撲 / 流動性風險",
     "action": "🔴 減碼避險 / 暫停扣款",
@@ -16,10 +16,10 @@
   },
   "macro_data": {
     "TLT": {
-      "price": 77.88,
+      "price": 77.79,
       "ma200": 81.3,
       "above_ma200": false,
-      "bias_ma200_pct": -4.21
+      "bias_ma200_pct": -4.32
     },
     "TNX_10Y": {
       "current": 5.2,
@@ -27,7 +27,7 @@
       "trend": "up"
     },
     "VIX": {
-      "current": 17.98
+      "current": 17.69
     }
   }
 }

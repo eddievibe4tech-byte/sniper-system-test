@@ -1,16 +1,16 @@
 {
-  "updated_at": "2027-01-01T04:50:51.488803+08:00",
+  "updated_at": "2027-01-02T05:14:33.450464+08:00",
   "environment": {
     "market_state": "BEAR",
     "market_state_label": "熊市 (禁止開多)",
     "portfolio_state": "NORMAL",
     "portfolio_state_label": "正常運行",
-    "below_ma200_days": 18,
+    "below_ma200_days": 19,
     "locked_until": null,
     "macro_state": "BEAR_DEFENSE",
     "macro_max_exposure": 0.0,
     "breadth_pct": 0.5,
-    "days_in_current_state": 14,
+    "days_in_current_state": 15,
     "pending_state": "",
     "pending_days": 0,
     "macro_reasons": [],
@@ -19,17 +19,17 @@
     "reasons": []
   },
   "market_snapshot": {
-    "index": 90.95,
-    "ma60": 98.4949998219808,
+    "index": 91.5,
+    "ma60": 98.07749989827474,
     "ma200": 98.16,
     "ma60_source": "yfinance_60d",
-    "bias_pct": -7.35,
+    "bias_pct": -6.79,
     "anchor_symbol": "0050",
-    "trading_days_below": 18
+    "trading_days_below": 19
   },
   "decisions": [
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2330",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -93,7 +93,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2308",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -157,7 +157,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2454",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -221,7 +221,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2881",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -285,7 +285,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2317",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -349,7 +349,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2382",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -413,7 +413,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "3711",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -477,7 +477,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "3017",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -541,7 +541,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "1504",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -605,7 +605,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "1519",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -635,7 +635,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2303",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -699,7 +699,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2882",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -763,7 +763,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2412",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -827,7 +827,7 @@
       "budget": 50000
     },
     {
-      "timestamp": "2027-01-01T04:50:51.488803+08:00",
+      "timestamp": "2027-01-02T05:14:33.450464+08:00",
       "symbol": "2002",
       "market_state": "熊市 (禁止開多)",
       "portfolio_state": "正常運行",
@@ -884,7 +884,7 @@
     "scenario": "tsunami_freeze",
     "priority": 5,
     "title": "🚨 總經海嘯預警・全面停止買入",
-    "message": "大盤今日指標 -7.35% 或處於熊市/熔斷，系統性風險過高。\n1. 今日全面取消所有買入掛單。\n2. 剩餘未進場資金轉入活存泊車，靜待止穩。",
+    "message": "大盤今日指標 -6.79% 或處於熊市/熔斷，系統性風險過高。\n1. 今日全面取消所有買入掛單。\n2. 剩餘未進場資金轉入活存泊車，靜待止穩。",
     "is_blocked": true
   }
 }
