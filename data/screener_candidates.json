@@ -1,37 +1,17 @@
 {
   "candidates": [
     {
-      "code": "2301",
-      "name": "光寶科",
-      "industry": "電腦及週邊設備業",
-      "revenue_yoy": 54.46,
+      "code": "2308",
+      "name": "台達電",
+      "industry": "電子零組件業",
+      "revenue_yoy": 42.37,
       "inst_buy_days": 3,
-      "current_price": 215.0,
-      "ma20": 207.57,
-      "screened_at": "2026-12-25"
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "industry": "電子工業",
-      "revenue_yoy": 49.33,
-      "inst_buy_days": 3,
-      "current_price": 225.0,
-      "ma20": 218.85,
-      "screened_at": "2026-12-25"
-    },
-    {
-      "code": "1519",
-      "name": "華城",
-      "industry": "電機機械",
-      "revenue_yoy": 33.36,
-      "inst_buy_days": 3,
-      "current_price": 611.0,
-      "ma20": 541.12,
-      "screened_at": "2026-12-25"
+      "current_price": 1115.0,
+      "ma20": 1054.5,
+      "screened_at": "2027-01-01"
     }
   ],
-  "updated_at": "2026-12-25T17:36:23.231801",
+  "updated_at": "2027-01-01T18:48:21.209957",
   "rules_applied": "STRICT",
   "error": null
 }

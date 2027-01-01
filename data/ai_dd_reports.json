@@ -3,27 +3,11 @@
     {
       "sentiment": "Neutral",
       "risk_factor": "無近期重大新聞",
-      "conclusion": "光寶科 近期無重大消息，建議參考技術面與籌碼面",
-      "code": "2301",
-      "name": "光寶科",
-      "analyzed_at": "2026-12-25T17:36:23.515997"
-    },
-    {
-      "sentiment": "Neutral",
-      "risk_factor": "無近期重大新聞",
-      "conclusion": "鴻海 近期無重大消息，建議參考技術面與籌碼面",
-      "code": "2317",
-      "name": "鴻海",
-      "analyzed_at": "2026-12-25T17:36:24.531698"
-    },
-    {
-      "sentiment": "Neutral",
-      "risk_factor": "無近期重大新聞",
-      "conclusion": "華城 近期無重大消息，建議參考技術面與籌碼面",
-      "code": "1519",
-      "name": "華城",
-      "analyzed_at": "2026-12-25T17:36:24.616132"
+      "conclusion": "台達電 近期無重大消息，建議參考技術面與籌碼面",
+      "code": "2308",
+      "name": "台達電",
+      "analyzed_at": "2027-01-01T18:48:21.557317"
     }
   ],
-  "updated_at": "2026-12-25T17:36:24.623096"
+  "updated_at": "2027-01-01T18:48:21.557979"
 }
